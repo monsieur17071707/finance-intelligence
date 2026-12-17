@@ -11,172 +11,618 @@
   <p class="links"><a href="./">← Finance Intelligence</a> · <a href="#en">English</a></p>
 <h1 id="fr">Guide d'utilisation</h1>
 <p>Finance Intelligence est un tableau de bord de tes finances personnelles. Tout reste chiffré sur ton appareil : il n'y a aucun serveur. Les exemples de ce guide utilisent des montants inventés.</p>
-<h2>1. Premiers pas</h2>
+<p>La première partie explique les notions. La seconde, <strong>Comment faire</strong>, donne une fiche pas à pas pour chaque fonction.</p>
+<h2>1. Les notions de base</h2>
 <ul>
 <li><strong>Devise principale</strong> : la devise dans laquelle l'app fait ses totaux, analyses et prévisions (par exemple EUR). Chaque compte garde sa propre devise.</li>
-<li><strong>Comptes</strong> : ajoute tes comptes dans Plus › Comptes (espèces, banque, carte, mobile money…). Indique le <strong>solde d'ouverture</strong> : ce que contient le compte à une date donnée.</li>
-<li><strong>Catégories</strong> : une liste est créée au départ. Tu peux en ajouter dans Plus › Catégories, sur deux niveaux (par exemple « Alimentation › Courses »). Chaque catégorie principale reçoit automatiquement une couleur différente.</li>
+<li><strong>Compte</strong> : un endroit où se trouve ton argent (espèces, banque, carte, mobile money…). Son solde est toujours calculé à partir de ses opérations : tu ne le tapes jamais directement.</li>
+<li><strong>Période</strong> : un « mois » qui commence au jour que tu choisis (le 1er, le 25 parce que ton salaire arrive ce jour-là, ou le dernier jour du mois).</li>
+<li><strong>Dépense réelle</strong> et <strong>revenu réel</strong> : l'argent qui sort vraiment de ton patrimoine ou y entre. Un transfert entre tes comptes, un change, un prêt ou son remboursement ne sont <strong>pas</strong> des dépenses : ils sont comptés à part, comme flux techniques.</li>
+<li><strong>Patrimoine</strong> : tes comptes, plus ce qu'on te doit, moins ce que tu dois et l'argent de tiers que tu gardes. Prêter de l'argent ne le fait donc pas baisser : l'argent a seulement changé de forme.</li>
+<li><strong>Disponible</strong> : ce que tu peux encore dépenser d'ici la fin de la période sans toucher à ce qui est prévu.</li>
 </ul>
-<h2>2. Saisir une opération</h2>
-<p>Touche le bouton <strong>+</strong> en bas de l'écran.</p>
+<h2>2. L'accueil</h2>
 <ul>
-<li><strong>Dépense</strong> et <strong>Revenu</strong> : un montant, un compte, une catégorie.</li>
-<li><strong>Transfert</strong> : de l'argent qui passe d'un de tes comptes à un autre, dans la même devise. Ce n'est ni une dépense ni un revenu.</li>
-<li><strong>Change</strong> : de l'argent converti d'une devise à une autre (par exemple 100 EUR envoyés, 108 USD reçus). L'app en déduit ton taux réel et s'en sert en priorité pour ce jour-là.</li>
-<li><strong>Options avancées</strong> : frais liés à une opération, répartition sur plusieurs catégories, opération privée, pièces jointes.</li>
+<li><strong>Disponible</strong> : soldes des comptes inclus + revenus attendus − dépenses prévues − ce qui reste dans tes budgets − tes objectifs − ta marge de sécurité. Touche le <strong>i</strong> pour voir chaque terme.</li>
+<li><strong>Dépensable par jour</strong> : le disponible divisé par le nombre de jours restants, aujourd'hui compris.</li>
+<li><strong>Bilan de la période</strong> : revenus réels, dépenses réelles et leur différence.</li>
+<li><strong>Comptes</strong> : pour chaque compte, la <strong>fin de période</strong> (solde + opérations prévues) et, quand l'app a assez d'historique, la fin de période <strong>estimée avec tes dépenses habituelles</strong>.</li>
 </ul>
-<p>Une erreur ? Touche l'opération pour la modifier ou la supprimer. Les suppressions passent par la <strong>Corbeille</strong> (Plus › Corbeille) pendant 30 jours.</p>
-<h2>3. L'accueil</h2>
+<h2>3. Analyse et « Pourquoi ? »</h2>
 <ul>
-<li><strong>Disponible</strong> : ce que tu peux encore dépenser d'ici la fin de la période sans entamer ce qui est prévu. Calcul : soldes des comptes inclus + revenus attendus − dépenses prévues − ce qui reste dans tes budgets − tes objectifs − ta marge de sécurité. Touche le <strong>i</strong> pour voir chaque terme.</li>
-<li><strong>Dépensable par jour</strong> : le disponible divisé par le nombre de jours restants, aujourd'hui compris. S'il est négatif ou nul, il affiche 0.</li>
-<li><strong>Bilan de la période</strong> : revenus réels, dépenses réelles et leur différence. Les transferts et les changes n'y comptent pas.</li>
-</ul>
-<h2>4. Budgets</h2>
-<ul>
-<li>Un budget fixe un plafond pour une ou plusieurs catégories, sur une période.</li>
-<li>La barre devient orange vers 80 %, rouge au-delà de 100 %.</li>
-<li>« Projeté » : ce que tu auras dépensé en fin de période si tu continues au même rythme.</li>
-<li>Avec le <strong>report</strong>, ce qui reste (ou ce qui dépasse) passe à la période suivante.</li>
-</ul>
-<h2>5. Analyse et « Pourquoi ? »</h2>
-<ul>
-<li><strong>Verdict</strong> : un mot pour résumer la période (bonne, normale, difficile). Le détail du calcul est affiché sous le verdict.</li>
-<li><strong>Évolution</strong> : revenus et dépenses période par période, et la courbe de ton patrimoine.</li>
+<li><strong>Verdict</strong> : un mot pour résumer la période (bonne, normale, difficile), avec le détail du calcul.</li>
+<li><strong>Évolution</strong> : revenus et dépenses période par période, et la courbe de ton patrimoine. Touche une barre ou un montant abrégé (« 4,8 M ») pour voir le montant exact.</li>
+<li><strong>Coût de change estimé</strong> : l'écart entre ce que tes changes t'ont rapporté et ce que le taux de référence du jour aurait donné. Ce n'est pas une dépense.</li>
 <li><strong>Répartition</strong> : où va ton argent, catégorie par catégorie.</li>
-<li><strong>Pourquoi ?</strong> : explique en une phrase ce qui a changé par rapport à la période précédente (ou à ton habitude), puis catégorie par catégorie. La comparaison se fait sur les mêmes jours : si on est le 10, on compare au 10 de la période de référence.</li>
+<li><strong>Pourquoi ?</strong> : explique ce qui a changé par rapport à la période précédente (ou à ton habitude), sur les mêmes jours.</li>
 </ul>
-<h2>6. Prévisions et simulation</h2>
-<ul>
-<li><strong>Prévisions</strong> (Plus › Prévisions) : à partir de tes soldes d'aujourd'hui, de tes récurrences et de tes dépenses habituelles, l'app estime les périodes à venir.</li>
-<li><strong>Et si ?</strong> : teste un changement (« et si je dépensais 300 de moins en sorties ? ») sans rien modifier.</li>
-<li>Les estimations deviennent plus justes avec quelques mois d'historique.</li>
-</ul>
-<h2>7. Dettes, objectifs, récurrences</h2>
-<ul>
-<li><strong>Dettes et prêts</strong> : ce que tu dois et ce qu'on te doit, avec les remboursements et les échéances.</li>
-<li><strong>Objectifs</strong> : une somme à atteindre à une date ; l'app indique l'effort par période.</li>
-<li><strong>Récurrences</strong> : loyer, salaire, abonnements… Elles alimentent les échéances, le disponible et les prévisions.</li>
-</ul>
-<h2>8. Devises et taux de change</h2>
+<h2>4. Devises et taux de change</h2>
 <p>Pour convertir un montant dans ta devise principale, l'app prend, dans l'ordre :</p>
 <ul>
 <li>ton <strong>taux réel</strong> du jour (celui d'un change que tu as saisi) ;</li>
-<li>un <strong>taux saisi à la main</strong> (Plus › Taux de change) ;</li>
-<li>le <strong>taux publié</strong> pour ce jour-là (récupéré sur Internet, seuls des codes de devise et des dates sont envoyés) ;</li>
-<li>à défaut, le <strong>dernier taux connu</strong> : la conversion est alors marquée « provisoire » et corrigée automatiquement quand le bon taux arrive.</li>
+<li>un <strong>taux saisi à la main</strong> ;</li>
+<li>le <strong>taux publié</strong> pour ce jour-là (récupéré sur Internet : seuls des codes de devise et des dates sont envoyés) ;</li>
+<li>à défaut, le <strong>dernier taux connu</strong> : la conversion est marquée « provisoire », puis corrigée automatiquement quand le bon taux arrive.</li>
 </ul>
-<p><strong>Changer de devise principale</strong> : Plus › Réglages › Devise principale. L'app recalcule toutes tes opérations au taux de leur jour et te montre un aperçu avant de valider. Tes comptes gardent leur devise et leurs soldes.</p>
-<h2>9. Importer un historique</h2>
-<p>Plus › Importer. L'app reconnaît :</p>
+<h2>5. Comment faire — mise en route</h2>
+<h3>Créer un compte</h3>
+<ol>
+<li>Ouvre <strong>Plus › Comptes</strong>, puis touche <strong>Ajouter un compte</strong>.</li>
+<li>Donne un nom, un type (espèces, banque…) et une devise.</li>
+<li>Indique le <strong>solde d'ouverture</strong> et sa date : ce que contenait le compte ce jour-là.</li>
+<li>Choisis s'il compte dans le <strong>disponible</strong> et dans le <strong>patrimoine</strong>. Une épargne qu'on ne touche pas peut être exclue du disponible.</li>
+</ol>
+<p><strong>Exemple</strong> : « Banque », EUR, solde d'ouverture 1 250,00 au 1er mars.</p>
+<h3>Créer une catégorie ou une sous-catégorie</h3>
+<ol>
+<li>Ouvre <strong>Plus › Catégories</strong>.</li>
+<li>Touche <strong>Ajouter une catégorie</strong>. Pour une sous-catégorie, choisis la catégorie parente.</li>
+<li>Choisis un nom et une icône. Une catégorie principale reçoit automatiquement une couleur libre.</li>
+</ol>
+<p>Pour supprimer une catégorie déjà utilisée, l'app te demande une catégorie de remplacement.</p>
+<h3>Choisir le début de la période</h3>
+<ol>
+<li>Ouvre <strong>Plus › Paramètres</strong>.</li>
+<li>Touche <strong>Jour de début de période</strong> et choisis un jour de 1 à 28, ou <strong>Dernier jour du mois</strong>.</li>
+</ol>
+<p><strong>Exemple</strong> : ton salaire arrive le 25 ; avec le 25, ta période va du 25 au 24 du mois suivant.</p>
+<h2>6. Comment faire — saisir</h2>
+<h3>Saisir une dépense ou un revenu</h3>
+<ol>
+<li>Touche le bouton <strong>+</strong>.</li>
+<li>Choisis <strong>Dépense</strong> ou <strong>Revenu</strong>, tape le montant.</li>
+<li>Vérifie le compte et la catégorie. L'app propose la catégorie la plus probable d'après ton commentaire, le montant, le compte et le jour.</li>
+<li>Écris un commentaire si tu veux : dès les premières lettres, l'app te propose tes commentaires habituels. En choisir un remplit aussi la catégorie et le compte qui vont avec, sauf si tu les as déjà choisis.</li>
+<li>Touche <strong>Enregistrer</strong>.</li>
+</ol>
+<p><strong>Exemple</strong> : tu tapes « Bou », l'app propose « Boulangerie, pain et croissants » avec la catégorie Alimentation.</p>
+<h3>Enregistrer un transfert entre tes comptes</h3>
+<ol>
+<li>Touche <strong>+</strong>, puis <strong>Transfert</strong>.</li>
+<li>Choisis le compte de départ, le compte d'arrivée (même devise) et le montant.</li>
+<li>Ajoute des <strong>frais</strong> si le transfert en a coûté : ils sont comptés comme une dépense liée.</li>
+</ol>
+<p>Un transfert n'est ni une dépense ni un revenu. S'il va vers un compte exclu du disponible ou du patrimoine, il est marqué « sortie du périmètre ».</p>
+<h3>Enregistrer un change de devises</h3>
+<ol>
+<li>Touche <strong>+</strong>, puis <strong>Change</strong>.</li>
+<li>Choisis le compte qui envoie et le compte qui reçoit (devises différentes).</li>
+<li>Tape le montant envoyé et le montant reçu.</li>
+<li>L'app en déduit ton taux réel, utilisé en priorité pour ce jour-là.</li>
+</ol>
+<p><strong>Exemple</strong> : 100,00 EUR envoyés, 107,50 USD reçus.</p>
+<h3>Répartir une opération sur plusieurs catégories</h3>
+<ol>
+<li>Dans la saisie, ouvre <strong>Options avancées</strong>, puis <strong>Ventiler sur plusieurs catégories</strong>.</li>
+<li>Choisis une catégorie et un montant par ligne, ou active la répartition <strong>en %</strong>.</li>
+<li>Le reste à répartir doit arriver à zéro avant d'enregistrer.</li>
+</ol>
+<p><strong>Exemple</strong> : un ticket de supermarché de 80,00 : 60 % Alimentation, 40 % Maison.</p>
+<h3>Saisir un montant pas encore connu (provisoire)</h3>
+<ol>
+<li>Dans la saisie, ouvre <strong>Options avancées</strong> et coche <strong>Provisoire</strong>.</li>
+<li>Tape une estimation.</li>
+<li>Quand le montant réel est connu (relevé de carte), ouvre l'opération et confirme le montant exact.</li>
+</ol>
+<p>Pratique pour un paiement par carte dans une autre devise.</p>
+<h3>Étaler une dépense sur plusieurs mois</h3>
+<ol>
+<li>Dans <strong>Options avancées</strong>, choisis <strong>Étaler sur</strong> et le nombre de mois.</li>
+<li>Le solde du compte bouge à la date réelle, mais les analyses comptent une part égale chaque mois.</li>
+</ol>
+<p><strong>Exemple</strong> : une assurance annuelle de 240,00 comptée 20,00 par mois.</p>
+<h3>Enregistrer le remboursement d'un achat</h3>
+<ol>
+<li>Ouvre l'achat d'origine, puis touche <strong>Remboursement d'achat</strong>.</li>
+<li>Tape le montant remboursé.</li>
+<li>Par défaut, le remboursement réduit la dépense du mois de l'achat. Coche <strong>Compter à la date de réception</strong> pour l'inverse.</li>
+</ol>
+<h3>Copier une opération ou utiliser un modèle</h3>
 <ul>
-<li>les exports de l'<strong>application de référence</strong> (fichier Excel), avec en option le <strong>PDF</strong> de l'export pour reprendre les soldes d'ouverture ;</li>
-<li>les exports de <strong>Finance Intelligence</strong> ;</li>
-<li>tout fichier <strong>Excel ou CSV</strong>, en indiquant quelle colonne contient quoi.</li>
+<li><strong>Copier</strong> : ouvre une opération et touche <strong>Copier</strong>. La saisie est préremplie, à la date du jour.</li>
+<li><strong>Enregistrer un modèle</strong> : pendant une saisie, touche l'icône de signet en haut et donne un nom (« Loyer », « Recharge téléphone »).</li>
+<li><strong>Utiliser un modèle</strong> : tes modèles s'affichent en haut de la saisie ; touche-en un pour préremplir. Appui long pour le supprimer.</li>
 </ul>
+<h3>Pièces jointes, balises, opération privée</h3>
+<p>Dans <strong>Options avancées</strong> :</p>
+<ul>
+<li><strong>Pièces jointes</strong> : une photo du ticket, par exemple.</li>
+<li><strong>Balises</strong> : regroupe des opérations de catégories différentes (« Vacances », « Mariage »). Ajoute une balise, puis filtre par balise dans Transactions.</li>
+<li><strong>Privée</strong> : l'opération est masquée dans les rapports PDF.</li>
+</ul>
+<h3>Corriger ou supprimer une opération</h3>
+<ol>
+<li>Touche l'opération dans <strong>Transactions</strong>.</li>
+<li>Modifie-la, ou supprime-la : elle passe dans la <strong>Corbeille</strong> (Plus › Corbeille) pendant 30 jours.</li>
+<li><strong>Historique</strong> montre chaque modification ; <strong>Revenir à avant</strong> en annule une.</li>
+</ol>
+<h3>Chercher, filtrer et trier</h3>
+<ul>
+<li>Dans <strong>Transactions</strong>, la recherche porte sur les commentaires.</li>
+<li>Le bouton de filtre limite par période, compte, catégorie, personne, balise ou type de flux.</li>
+<li>Le bouton de tri classe par date ou par montant.</li>
+</ul>
+<h2>7. Comment faire — garder des soldes justes</h2>
+<h3>Rapprocher un compte</h3>
+<ol>
+<li>Ouvre <strong>Plus › Comptes</strong>, puis le compte.</li>
+<li>Touche <strong>Mettre à jour le solde</strong>.</li>
+<li>Tape le <strong>solde réel constaté</strong> (ce que contient ton portefeuille, ou le solde affiché par ta banque).</li>
+<li>L'écart est enregistré : en dépense <strong>Non identifié</strong> s'il manque de l'argent, en ajustement positif s'il y en a plus.</li>
+</ol>
+<p><strong>Exemple</strong> : l'app dit 280,00, ton portefeuille contient 235,00 : 45,00 passent en Non identifié.</p>
+<p>Tu peux régler un <strong>Rappel de rapprochement</strong> dans les réglages du compte.</p>
+<h3>Traiter un doublon</h3>
+<p>Si une opération ressemble à une autre (même compte, même montant, 2 jours d'écart au plus, commentaire semblable), une <strong>alerte de doublon</strong> apparaît. Ouvre-la, puis supprime l'une des deux, ou indique que ce n'est pas un doublon : la paire ne sera plus signalée.</p>
+<h2>8. Comment faire — budgets</h2>
+<h3>Créer un budget</h3>
+<ol>
+<li>Ouvre l'onglet <strong>Budgets</strong>, puis <strong>Nouveau budget</strong>.</li>
+<li>Choisis une ou plusieurs catégories et un montant par période.</li>
+<li>Option : <strong>Limiter à certains comptes</strong>.</li>
+<li>Option : <strong>Reporter le reste</strong> : ce qui reste (ou ce qui dépasse) passe à la période suivante.</li>
+</ol>
+<p><strong>Exemple</strong> : Alimentation, 300,00 par mois.</p>
+<h3>Lire et modifier un budget</h3>
+<ul>
+<li>La barre devient orange au seuil d'avertissement (80 % par défaut, réglable dans Paramètres), rouge au-delà de 100 %.</li>
+<li><strong>Projeté</strong> : ce que tu auras dépensé en fin de période au rythme actuel.</li>
+<li><strong>Modifier le budget</strong> : choisis si le changement vaut depuis le début de la période en cours ou à partir de maintenant. Les périodes passées gardent leur ancien montant.</li>
+</ul>
+<h2>9. Comment faire — échéances et récurrences</h2>
+<h3>Créer une récurrence</h3>
+<ol>
+<li>Ouvre <strong>Plus › Récurrences</strong>, puis <strong>Nouvelle échéance</strong>.</li>
+<li>Choisis le type (dépense, revenu, transfert), le compte, la catégorie, le montant et la fréquence (par exemple chaque mois le 5).</li>
+<li>Pour une facture variable, coche <strong>Montant estimé</strong> : tu l'ajusteras à la confirmation.</li>
+<li>Pour une échéance unique (une taxe annuelle), choisis <strong>Une seule fois</strong>.</li>
+</ol>
+<h3>Confirmer, sauter ou suspendre</h3>
+<ul>
+<li>Dans <strong>Plus › Échéances</strong>, touche une échéance : <strong>Confirmer</strong> crée l'opération (montant et date ajustables), <strong>Sauter cette fois</strong> l'ignore.</li>
+<li><strong>Suspendre</strong> arrête une récurrence sans la supprimer.</li>
+<li>Une échéance passée non confirmée est <strong>en retard</strong> : elle reste attendue, sans être comptée comme certaine.</li>
+</ul>
+<p>L'app peut aussi te proposer des récurrences repérées dans ton historique : tu acceptes ou tu refuses.</p>
+<h2>10. Comment faire — dettes, prêts et argent de tiers</h2>
+<h3>Enregistrer un prêt ou une dette</h3>
+<ol>
+<li>Ouvre <strong>Plus › Dettes et prêts</strong>, puis <strong>Nouveau prêt ou dette</strong>.</li>
+<li>Choisis la personne, le sens (<strong>Prêter</strong> ou <strong>Emprunter</strong>), le montant, le compte et, si tu veux, une échéance.</li>
+<li>Pour un remboursement : ouvre la dette, puis <strong>Remboursement reçu</strong> ou <strong>Je rembourse</strong>.</li>
+</ol>
+<p>Ni le prêt ni le remboursement ne sont des dépenses ou des revenus. Ton patrimoine ne bouge pas : ce qu'on te doit y est compté.</p>
+<h3>Annuler une créance</h3>
+<p>Si la personne ne rembourse pas, ouvre la dette et touche <strong>Annuler la créance</strong>. Le reste dû devient une dépense réelle, et ton patrimoine baisse d'autant.</p>
+<h3>Gérer de l'argent collecté pour quelqu'un</h3>
+<ol>
+<li>Dans <strong>Plus › Dettes et prêts</strong>, ouvre la personne.</li>
+<li>Touche <strong>Je reçois pour elle</strong> quand tu encaisses, <strong>Je reverse</strong> quand tu rends l'argent.</li>
+<li>Le reste à reverser apparaît dans la section <strong>Argent de tiers</strong>.</li>
+</ol>
+<p><strong>Exemple</strong> : tu collectes 30,00 pour un ami, puis tu lui en reverses 10,00 : il reste 20,00 à reverser, affiché à part et retiré de ton patrimoine.</p>
+<h2>11. Comment faire — objectifs, prévisions, simulations</h2>
+<h3>Créer un objectif</h3>
+<ol>
+<li>Ouvre <strong>Plus › Objectifs</strong>, puis <strong>Nouvel objectif</strong>.</li>
+<li>Donne un nom, une somme cible et une date.</li>
+<li>Choisis le suivi : <strong>Comptes liés</strong> (le solde d'un compte épargne) ou <strong>Versements</strong> (tu notes ce que tu mets de côté avec <strong>Mettre de côté</strong>).</li>
+<li>L'app indique l'effort par période. L'argent réservé est retiré de ton disponible.</li>
+</ol>
+<h3>Lire les prévisions</h3>
+<p><strong>Plus › Prévisions</strong> estime les prochaines périodes (revenus, dépenses, épargne, patrimoine) à partir de tes récurrences et de tes dépenses habituelles. Il faut quelques mois d'historique.</p>
+<h3>Faire une simulation « Et si ? »</h3>
+<ol>
+<li>Ouvre <strong>Plus › Et si ?</strong>.</li>
+<li>Choisis : un <strong>Achat</strong> à une date, une <strong>Catégorie</strong> qui baisse ou monte d'un pourcentage, ou une <strong>Épargne</strong>.</li>
+<li>L'effet sur les 6 prochaines périodes s'affiche : rien n'est enregistré.</li>
+<li>Si le résultat te convient, <strong>Créer ce budget</strong> ou <strong>Créer cet objectif</strong> le transforme en vrai budget ou objectif.</li>
+</ol>
+<p><strong>Exemple</strong> : « Et si je dépensais 20 % de moins en sorties ? »</p>
+<h2>12. Comment faire — alertes, rappels, accueil</h2>
+<h3>Choisir ses alertes</h3>
+<p>Dans <strong>Plus › Paramètres</strong> :</p>
+<ul>
+<li>active ou coupe chaque type d'alerte : seuils de budget, échéances en retard, solde projeté négatif, taux provisoires anciens, dépenses exceptionnelles, doublons probables ;</li>
+<li>règle le <strong>Seuil d'avertissement des budgets</strong> ;</li>
+<li><strong>Notifier les nouvelles alertes</strong> envoie une notification sur le téléphone.</li>
+</ul>
+<p>Chaque alerte n'apparaît qu'une fois. Retrouve-les toutes dans <strong>Plus › Alertes</strong>.</p>
+<h3>Recevoir des rappels</h3>
+<ol>
+<li>Dans <strong>Plus › Paramètres</strong>, touche <strong>Autoriser les notifications</strong>.</li>
+<li>Règle <strong>Rappels</strong> (combien de temps avant une échéance).</li>
+<li>Active les <strong>Heures calmes</strong> pour ne rien recevoir la nuit.</li>
+</ol>
+<p>Les rappels fonctionnent sans réseau.</p>
+<h3>Personnaliser l'accueil</h3>
+<p>En bas de l'accueil, touche <strong>Personnaliser l'accueil</strong> : coche les blocs à afficher et fais-les glisser pour changer leur ordre.</p>
+<h2>13. Comment faire — taux de change</h2>
+<h3>Mettre à jour les taux</h3>
+<p>Ouvre <strong>Plus › Taux de change</strong>, puis <strong>Mettre à jour les taux</strong>. L'app récupère le taux du jour et corrige les conversions provisoires avec le taux de leur date.</p>
+<h3>Saisir un taux à la main</h3>
+<p>Dans <strong>Plus › Taux de change</strong>, touche <strong>Taux manuel</strong> : choisis les deux devises, la date et le taux. Il passe avant le taux publié.</p>
+<h3>Changer de devise principale</h3>
+<ol>
+<li>Ouvre <strong>Plus › Paramètres › Devise principale</strong> et choisis la nouvelle devise.</li>
+<li>L'app montre un aperçu : patrimoine avant et après.</li>
+<li>Confirme, puis tape ton mot de passe.</li>
+</ol>
+<p>Toutes tes opérations sont recalculées au taux de leur jour. Tes comptes gardent leur devise et leurs soldes.</p>
+<h2>14. Comment faire — importer et exporter</h2>
+<h3>Importer un historique</h3>
+<ol>
+<li>Ouvre <strong>Plus › Importer</strong> et choisis le fichier (Excel ou CSV).</li>
+<li>L'app reconnaît les exports de l'application de référence (avec, en option, le PDF pour les soldes d'ouverture), ceux de Finance Intelligence, ou te demande quelle colonne contient quoi.</li>
+<li>Associe chaque compte du fichier à un compte existant ou nouveau, puis les catégories.</li>
+<li>Vérifie l'<strong>aperçu</strong> : rien n'est enregistré avant.</li>
+</ol>
 <p>Bon à savoir :</p>
 <ul>
-<li><strong>Rien n'est enregistré avant l'aperçu</strong>, et un import peut être annulé ensuite (Plus › Importer › Imports précédents).</li>
-<li><strong>Tes soldes actuels ne bougent pas</strong> quand tu importes un historique plus ancien que ce que l'app connaît déjà : son effet est neutralisé à la date de ta première opération connue. Les soldes plus anciens sont alors indicatifs.</li>
-<li>Un compte du fichier dans une autre devise qu'un compte existant de même nom est créé à part (par exemple « ESPÈCES (USD) »).</li>
-<li>Les <strong>doublons</strong> sont ignorés : lignes déjà importées, et opérations identiques déjà présentes (même compte, même jour, même montant), même saisies à la main.</li>
-<li>Une catégorie « CHANGE (EUR EN USD) » devient un <strong>change</strong> vers ton compte dans la devise nommée, pas une dépense.</li>
-<li>Les dettes et prêts d'un export Finance Intelligence ne sont pas importés : pour tout reprendre, utilise <strong>Restaurer une sauvegarde</strong>.</li>
+<li><strong>Tes soldes actuels ne bougent pas</strong> si tu importes un historique plus ancien : l'aperçu montre les soldes avant et après.</li>
+<li><strong>Doublons probables</strong> : une ligne qui ressemble à une opération déjà présente est listée et n'est pas importée par défaut. Coche <strong>Importer quand même</strong> pour celles qui sont de vraies opérations distinctes.</li>
+<li>Une dépense « CHANGE (EUR EN USD) » devient un <strong>change</strong> vers ton compte dans la devise nommée.</li>
+<li>Les taux manquants sont récupérés sur Internet avant l'aperçu.</li>
+<li>Un import peut être annulé ensuite, depuis <strong>Plus › Importer</strong>.</li>
 </ul>
-<h2>10. Sauvegarde et sécurité</h2>
+<h3>Exporter</h3>
+<p><strong>Plus › Exporter</strong> : choisis la période et le format.</p>
 <ul>
-<li>L'app fait une sauvegarde chiffrée chaque jour sur l'appareil. Tu peux aussi l'envoyer sur <strong>ton</strong> Google Drive (dossier caché réservé à l'app) : elle est chiffrée avant l'envoi.</li>
-<li>Pour passer d'un appareil à l'autre : sauvegarde sur Drive, puis <strong>Restaurer une sauvegarde</strong> sur l'autre appareil.</li>
-<li>L'app se verrouille seule après un délai. Tu peux la déverrouiller avec ton mot de passe, ton <strong>empreinte digitale</strong> (téléphone) ou <strong>Windows Hello</strong> (PC).</li>
-<li><strong>Mode discret</strong> (l'œil sur l'accueil) : masque les montants.</li>
+<li><strong>CSV</strong> ou <strong>XLSX</strong> : tes données, pour un tableur.</li>
+<li><strong>PDF</strong> : un rapport de la période (synthèse, graphique, « Pourquoi ? », opérations, sans les opérations privées).</li>
 </ul>
-<h2>11. Questions fréquentes</h2>
+<h2>15. Comment faire — sauvegarde et sécurité</h2>
+<h3>Sauvegarder</h3>
 <ul>
-<li><strong>Pourquoi un montant est-il marqué « provisoire » ?</strong> Le taux du jour n'était pas encore connu. Il est corrigé à la prochaine mise à jour des taux (Plus › Taux de change › Mettre à jour les taux).</li>
-<li><strong>Un import affiche des lignes refusées.</strong> Le message dit la raison et quoi changer dans l'import (par exemple choisir un autre compte). Ton fichier n'a pas à être modifié.</li>
+<li>L'app fait chaque jour une sauvegarde chiffrée sur l'appareil.</li>
+<li><strong>Plus › Sauvegarde</strong>, section <strong>Sauvegarde Google Drive</strong> : une fois activée, une sauvegarde chiffrée par jour dans <strong>ton</strong> Google Drive, dans un dossier réservé à l'app.</li>
+<li><strong>Exporter le fichier de sauvegarde</strong> : une copie chiffrée où tu veux (PC, clé USB, e-mail à toi-même).</li>
+</ul>
+<h3>Restaurer une sauvegarde</h3>
+<ol>
+<li><strong>Plus › Sauvegarde › Restaurer une sauvegarde</strong> ; sur un nouvel appareil, choisis la restauration au premier lancement.</li>
+<li>Choisis la sauvegarde (Google Drive ou fichier).</li>
+<li>Tape le mot de passe de l'époque, ou ta <strong>clé de secours</strong>.</li>
+<li>Vérifie l'aperçu (nombre d'opérations, de comptes…) et confirme. Une copie de l'état actuel est gardée avant.</li>
+</ol>
+<h3>Protéger l'accès</h3>
+<p>Dans <strong>Plus › Paramètres</strong> :</p>
+<ul>
+<li><strong>Verrouillage automatique</strong> après un délai ;</li>
+<li><strong>Changer le mot de passe</strong>, <strong>Changer le PIN</strong> ;</li>
+<li>déverrouillage par <strong>empreinte digitale</strong> (téléphone) ou <strong>Windows Hello</strong> (PC) ;</li>
+<li><strong>Bloquer les captures d'écran</strong> ;</li>
+<li><strong>Nouvelle clé de secours</strong> : à noter et garder hors de l'appareil.</li>
+</ul>
+<p>Sur l'accueil, l'œil active le <strong>Mode discret</strong> : les montants sont masqués.</p>
+<h3>Clôturer une période et nettoyer l'historique</h3>
+<ul>
+<li><strong>Clôture des périodes</strong> : une période clôturée ne peut plus être modifiée (ni ajout, ni import). Tu peux la rouvrir.</li>
+<li><strong>Purger l'historique des modifications</strong> : efface le journal des anciens changements. Ton mot de passe est demandé.</li>
+</ul>
+<h3>Supprimer le profil</h3>
+<ol>
+<li><strong>Plus › Paramètres › Supprimer le profil</strong>.</li>
+<li>Tape ton mot de passe, puis le mot <strong>SUPPRIMER</strong>. Coche <strong>Garder mes sauvegardes Google Drive</strong> si tu veux les conserver.</li>
+<li>L'app crée une <strong>dernière sauvegarde chiffrée</strong> et te demande où l'enregistrer. Tu pourras la rouvrir avec ton mot de passe ou ta clé de secours.</li>
+<li>Tout est ensuite effacé de l'appareil.</li>
+</ol>
+<h2>16. Questions fréquentes</h2>
+<ul>
+<li><strong>Pourquoi un montant est-il « provisoire » ?</strong> Le taux du jour n'était pas encore connu. Il est corrigé à la prochaine mise à jour des taux.</li>
+<li><strong>Pourquoi mon patrimoine n'a pas baissé quand j'ai prêté de l'argent ?</strong> Parce que l'argent t'est dû : il compte toujours dans ton patrimoine. Le solde du compte et ton disponible, eux, ont baissé.</li>
+<li><strong>Un bandeau « Hors ligne » s'affiche.</strong> Tout fonctionne, sauf la mise à jour des taux (le dernier taux connu est utilisé) et la sauvegarde Drive, qui partira à la prochaine connexion.</li>
+<li><strong>Un import affiche des lignes refusées.</strong> Le message dit la raison et quoi changer dans l'import. Ton fichier n'a pas à être modifié.</li>
 <li><strong>Mon fichier ne contient aucune opération.</strong> Un export ne contient que la période choisie au moment de l'export : refais-le avec toute la période voulue.</li>
-<li><strong>Les textes sont trop grands.</strong> L'app suit la taille de police de ton téléphone ; au-delà d'une certaine taille, elle la limite pour rester lisible.</li>
+<li><strong>Les textes sont trop grands.</strong> L'app suit la taille de police de ton téléphone et la limite au-delà d'une certaine taille.</li>
 </ul>
   <section id="en">
 <h1 id="en-guide">User guide</h1>
 <p>Finance Intelligence is a dashboard for your personal finances. Everything stays encrypted on your device: there is no server. The examples in this guide use made-up amounts.</p>
-<h2>1. Getting started</h2>
+<p>The first part explains the ideas. The second, <strong>How to</strong>, gives a step-by-step sheet for each feature.</p>
+<h2>1. The basics</h2>
 <ul>
-<li><strong>Main currency</strong>: the currency the app uses for totals, analysis and forecasts (for example EUR). Each account keeps its own currency.</li>
-<li><strong>Accounts</strong>: add your accounts in More › Accounts (cash, bank, card, mobile money…). Enter the <strong>opening balance</strong>: what the account holds on a given date.</li>
-<li><strong>Categories</strong>: a starter list is created. Add more in More › Categories, on two levels (for example « Food › Groceries »). Each main category automatically gets a different color.</li>
+<li><strong>Main currency</strong>: the currency the app uses for totals, analyses and forecasts (for example EUR). Each account keeps its own currency.</li>
+<li><strong>Account</strong>: a place where your money is (cash, bank, card, mobile money…). Its balance is always computed from its transactions: you never type it directly.</li>
+<li><strong>Period</strong>: a "month" that starts on the day you choose (the 1st, the 25th because your salary arrives that day, or the last day of the month).</li>
+<li><strong>Real expense</strong> and <strong>real income</strong>: money that actually leaves or enters your net worth. A transfer between your accounts, a currency exchange, a loan or its repayment are <strong>not</strong> expenses: they are counted separately, as technical flows.</li>
+<li><strong>Net worth</strong>: your accounts, plus what you are owed, minus what you owe and third-party money you hold. Lending money does not lower it: the money only changed form.</li>
+<li><strong>Available</strong>: what you can still spend until the end of the period without touching what is planned.</li>
 </ul>
-<h2>2. Entering a transaction</h2>
-<p>Tap the <strong>+</strong> button at the bottom of the screen.</p>
+<h2>2. Home</h2>
 <ul>
-<li><strong>Expense</strong> and <strong>Income</strong>: an amount, an account, a category.</li>
-<li><strong>Transfer</strong>: money moving between two of your accounts in the same currency. Neither spending nor income.</li>
-<li><strong>Exchange</strong>: money converted from one currency to another. The app derives your real rate and uses it first for that day.</li>
-<li><strong>Advanced options</strong>: linked fees, split across categories, private transaction, attachments.</li>
+<li><strong>Available</strong>: included account balances + expected income − planned expenses − what is left in your budgets − your goals − your safety margin. Tap the <strong>i</strong> to see each term.</li>
+<li><strong>Spendable per day</strong>: available divided by the days left, today included.</li>
+<li><strong>Period summary</strong>: real income, real expenses and the difference.</li>
+<li><strong>Accounts</strong>: for each account, the <strong>end of period</strong> (balance + planned transactions) and, once the app has enough history, the end of period <strong>estimated with your usual spending</strong>.</li>
 </ul>
-<p>Made a mistake? Tap the transaction to edit or delete it. Deleted items stay in the <strong>Trash</strong> (More › Trash) for 30 days.</p>
-<h2>3. Home</h2>
+<h2>3. Analysis and "Why?"</h2>
 <ul>
-<li><strong>Available</strong>: what you can still spend until the end of the period without touching what is planned. Formula: balances of included accounts + expected income − planned expenses − what's left in your budgets − your goals − your safety margin. Tap <strong>i</strong> to see each term.</li>
-<li><strong>Spendable per day</strong>: available divided by the days left, today included. Shows 0 if it is zero or negative.</li>
-<li><strong>Period summary</strong>: real income, real spending and the difference. Transfers and exchanges don't count.</li>
-</ul>
-<h2>4. Budgets</h2>
-<ul>
-<li>A budget caps one or more categories over a period.</li>
-<li>The bar turns orange around 80 %, red above 100 %.</li>
-<li>« Projected »: what you'll have spent by the end of the period at the same pace.</li>
-<li>With <strong>rollover</strong>, what's left (or overspent) carries to the next period.</li>
-</ul>
-<h2>5. Analysis and « Why? »</h2>
-<ul>
-<li><strong>Verdict</strong>: one word for the period (good, normal, tough). The calculation is shown below it.</li>
-<li><strong>Evolution</strong>: income and spending period by period, and your net worth curve.</li>
+<li><strong>Verdict</strong>: one word for the period (good, normal, hard), with the details of the calculation.</li>
+<li><strong>Trend</strong>: income and expenses period by period, and your net worth curve. Tap a bar or a short amount ("4.8 M") to see the exact amount.</li>
+<li><strong>Estimated exchange cost</strong>: the gap between what your exchanges gave you and what the day's reference rate would have given. It is not an expense.</li>
 <li><strong>Breakdown</strong>: where your money goes, category by category.</li>
-<li><strong>Why?</strong>: explains in one sentence what changed compared with the previous period (or your usual), then category by category, on the same days of each period.</li>
+<li><strong>Why?</strong>: explains what changed compared with the previous period (or your usual), on the same days.</li>
 </ul>
-<h2>6. Forecast and simulation</h2>
+<h2>4. Currencies and exchange rates</h2>
+<p>To convert an amount into your main currency, the app uses, in this order:</p>
 <ul>
-<li><strong>Forecast</strong> (More › Forecast): from today's balances, your recurring items and your usual spending, the app estimates the coming periods.</li>
-<li><strong>What if?</strong>: test a change without modifying anything.</li>
-<li>Estimates get better with a few months of history.</li>
+<li>your <strong>real rate</strong> of the day (from an exchange you entered);</li>
+<li>a <strong>rate typed by hand</strong>;</li>
+<li>the <strong>published rate</strong> for that day (fetched online: only currency codes and dates are sent);</li>
+<li>otherwise the <strong>last known rate</strong>: the conversion is marked "provisional", then fixed automatically when the right rate arrives.</li>
 </ul>
-<h2>7. Debts, goals, recurring items</h2>
+<h2>5. How to — getting started</h2>
+<h3>Create an account</h3>
+<ol>
+<li>Open <strong>More › Accounts</strong>, then tap <strong>Add account</strong>.</li>
+<li>Give a name, a type (cash, bank…) and a currency.</li>
+<li>Enter the <strong>opening balance</strong> and its date: what the account held that day.</li>
+<li>Choose whether it counts in <strong>available</strong> and in <strong>net worth</strong>. Savings you never touch can be left out of available.</li>
+</ol>
+<p><strong>Example</strong>: "Bank", EUR, opening balance 1,250.00 on March 1st.</p>
+<h3>Create a category or subcategory</h3>
+<ol>
+<li>Open <strong>More › Categories</strong>.</li>
+<li>Tap <strong>Add category</strong>. For a subcategory, pick the parent category.</li>
+<li>Choose a name and an icon. A main category automatically gets a free color.</li>
+</ol>
+<p>To delete a category already in use, the app asks for a replacement category.</p>
+<h3>Choose when the period starts</h3>
+<ol>
+<li>Open <strong>More › Settings</strong>.</li>
+<li>Tap <strong>Period start day</strong> and choose a day from 1 to 28, or <strong>Last day of the month</strong>.</li>
+</ol>
+<p><strong>Example</strong>: your salary arrives on the 25th; with the 25th, your period runs from the 25th to the 24th of the next month.</p>
+<h2>6. How to — entering transactions</h2>
+<h3>Enter an expense or income</h3>
+<ol>
+<li>Tap the <strong>+</strong> button.</li>
+<li>Choose <strong>Expense</strong> or <strong>Income</strong> and type the amount.</li>
+<li>Check the account and category. The app suggests the most likely category from your comment, the amount, the account and the day.</li>
+<li>Add a comment if you want: from the first letters, the app offers your usual comments. Picking one also fills in the matching category and account, unless you already chose them.</li>
+<li>Tap <strong>Save</strong>.</li>
+</ol>
+<p><strong>Example</strong>: you type "Bak", the app offers "Bakery, bread and croissants" with the Food category.</p>
+<h3>Record a transfer between your accounts</h3>
+<ol>
+<li>Tap <strong>+</strong>, then <strong>Transfer</strong>.</li>
+<li>Choose the source account, the destination account (same currency) and the amount.</li>
+<li>Add a <strong>fee</strong> if the transfer cost something: it counts as a linked expense.</li>
+</ol>
+<p>A transfer is neither an expense nor income. If it goes to an account left out of available or net worth, it is marked "out of scope".</p>
+<h3>Record a currency exchange</h3>
+<ol>
+<li>Tap <strong>+</strong>, then <strong>Exchange</strong>.</li>
+<li>Choose the account that sends and the account that receives (different currencies).</li>
+<li>Type the amount sent and the amount received.</li>
+<li>The app derives your real rate and uses it first for that day.</li>
+</ol>
+<p><strong>Example</strong>: 100.00 EUR sent, 107.50 USD received.</p>
+<h3>Split a transaction across categories</h3>
+<ol>
+<li>In the entry screen, open <strong>Advanced options</strong>, then <strong>Split across categories</strong>.</li>
+<li>Choose a category and an amount per line, or switch to splitting <strong>in %</strong>.</li>
+<li>What is left to split must reach zero before saving.</li>
+</ol>
+<p><strong>Example</strong>: an 80.00 supermarket receipt: 60% Food, 40% Home.</p>
+<h3>Enter an amount not yet known (provisional)</h3>
+<ol>
+<li>In the entry screen, open <strong>Advanced options</strong> and tick <strong>Provisional</strong>.</li>
+<li>Type an estimate.</li>
+<li>When the real amount is known (card statement), open the transaction and confirm the exact amount.</li>
+</ol>
+<p>Handy for a card payment in another currency.</p>
+<h3>Spread an expense over several months</h3>
+<ol>
+<li>In <strong>Advanced options</strong>, choose <strong>Spread over</strong> and the number of months.</li>
+<li>The account balance moves on the real date, but analyses count an equal share each month.</li>
+</ol>
+<p><strong>Example</strong>: a 240.00 yearly insurance counted as 20.00 per month.</p>
+<h3>Record a purchase refund</h3>
+<ol>
+<li>Open the original purchase, then tap <strong>Purchase refund</strong>.</li>
+<li>Type the refunded amount.</li>
+<li>By default, the refund reduces the expense in the month of the purchase. Tick the option to count it on the date received instead.</li>
+</ol>
+<h3>Copy a transaction or use a template</h3>
 <ul>
-<li><strong>Debts and loans</strong>: what you owe and what you're owed, with repayments and due dates.</li>
-<li><strong>Goals</strong>: an amount to reach by a date; the app shows the effort per period.</li>
-<li><strong>Recurring items</strong>: rent, salary, subscriptions… They feed due items, available money and forecasts.</li>
+<li><strong>Copy</strong>: open a transaction and tap <strong>Copy</strong>. The entry is prefilled, dated today.</li>
+<li><strong>Save a template</strong>: while entering, tap the bookmark icon at the top and give it a name ("Rent", "Phone top-up").</li>
+<li><strong>Use a template</strong>: your templates show at the top of the entry screen; tap one to prefill. Long-press to delete it.</li>
 </ul>
-<h2>8. Currencies and exchange rates</h2>
-<p>To convert an amount into your main currency, the app uses, in order:</p>
+<h3>Attachments, tags, private transactions</h3>
+<p>In <strong>Advanced options</strong>:</p>
 <ul>
-<li>your <strong>real rate</strong> that day (from an exchange you entered);</li>
-<li>a <strong>manual rate</strong> (More › Exchange rates);</li>
-<li>the <strong>published rate</strong> for that day (fetched online; only currency codes and dates are sent);</li>
-<li>otherwise the <strong>last known rate</strong>: the conversion is marked « provisional » and corrected automatically when the right rate arrives.</li>
+<li><strong>Attachments</strong>: a photo of the receipt, for example.</li>
+<li><strong>Tags</strong>: group transactions from different categories ("Holidays", "Wedding"). Add a tag, then filter by tag in Transactions.</li>
+<li><strong>Private</strong>: the transaction is hidden in PDF reports.</li>
 </ul>
-<p><strong>Changing the main currency</strong>: More › Settings › Main currency. The app recalculates all transactions at the rate of their day and shows a preview before you confirm. Accounts keep their currency and balances.</p>
-<h2>9. Importing history</h2>
-<p>More › Import. The app recognizes exports from the <strong>reference app</strong> (Excel, plus the optional <strong>PDF</strong> for opening balances), <strong>Finance Intelligence</strong> exports, and any <strong>Excel or CSV</strong> file once you map its columns.</p>
+<h3>Fix or delete a transaction</h3>
+<ol>
+<li>Tap the transaction in <strong>Transactions</strong>.</li>
+<li>Edit it, or delete it: it goes to the <strong>Trash</strong> (More › Trash) for 30 days.</li>
+<li><strong>History</strong> shows every change; you can undo one of them.</li>
+</ol>
+<h3>Search, filter and sort</h3>
 <ul>
-<li><strong>Nothing is saved before the preview</strong>, and an import can be undone afterwards (More › Import › Previous imports).</li>
-<li><strong>Your current balances don't move</strong> when you import history older than what the app already knows: its effect is offset on the date of your first known transaction.</li>
-<li>An account with the same name as an existing one but in another currency is created separately (for example « CASH (USD) »).</li>
-<li><strong>Duplicates</strong> are skipped: rows already imported, and identical transactions already in the app (same account, day and amount), even entered by hand.</li>
-<li>Debts and loans from a Finance Intelligence export are not imported: use <strong>Restore a backup</strong> to bring everything over.</li>
+<li>In <strong>Transactions</strong>, search looks in comments.</li>
+<li>The filter button limits by period, account, category, person, tag or flow type.</li>
+<li>The sort button orders by date or by amount.</li>
 </ul>
-<h2>10. Backup and security</h2>
+<h2>7. How to — keeping balances right</h2>
+<h3>Reconcile an account</h3>
+<ol>
+<li>Open <strong>More › Accounts</strong>, then the account.</li>
+<li>Tap the balance update button.</li>
+<li>Type the <strong>actual balance</strong> you see (what your wallet holds, or what your bank shows).</li>
+<li>The gap is recorded: as an <strong>Unidentified</strong> expense if money is missing, as a positive adjustment if there is more.</li>
+</ol>
+<p><strong>Example</strong>: the app says 280.00, your wallet holds 235.00: 45.00 goes to Unidentified.</p>
+<p>You can set a reconciliation reminder in the account settings.</p>
+<h3>Handle a duplicate</h3>
+<p>If a transaction looks like another one (same account, same amount, at most 2 days apart, similar comment), a <strong>duplicate alert</strong> shows up. Open it, then delete one of the two, or say it is not a duplicate: the pair will not be flagged again.</p>
+<h2>8. How to — budgets</h2>
+<h3>Create a budget</h3>
+<ol>
+<li>Open the <strong>Budgets</strong> tab, then <strong>New budget</strong>.</li>
+<li>Choose one or more categories and an amount per period.</li>
+<li>Optional: limit it to some accounts.</li>
+<li>Optional: <strong>Roll over</strong>: what is left (or overspent) moves to the next period.</li>
+</ol>
+<p><strong>Example</strong>: Food, 300.00 per month.</p>
+<h3>Read and edit a budget</h3>
 <ul>
-<li>The app makes a daily encrypted backup on the device. You can also send it to <strong>your own</strong> Google Drive (hidden app folder): it is encrypted before upload.</li>
-<li>To move to another device: back up to Drive, then <strong>Restore a backup</strong> on the other device.</li>
-<li>The app locks itself after a delay. Unlock with your password, your <strong>fingerprint</strong> (phone) or <strong>Windows Hello</strong> (PC).</li>
-<li><strong>Discreet mode</strong> (the eye on Home) hides amounts.</li>
+<li>The bar turns orange at the warning threshold (80% by default, set in Settings) and red above 100%.</li>
+<li><strong>Projected</strong>: what you will have spent at the end of the period at the current pace.</li>
+<li><strong>Edit budget</strong>: choose whether the change applies from the start of the current period or from now. Past periods keep their old amount.</li>
 </ul>
-<h2>11. FAQ</h2>
+<h2>9. How to — due items and recurring items</h2>
+<h3>Create a recurring item</h3>
+<ol>
+<li>Open <strong>More › Recurring items</strong>, then <strong>New due item</strong>.</li>
+<li>Choose the type (expense, income, transfer), account, category, amount and frequency (for example monthly on the 5th).</li>
+<li>For a variable bill, tick <strong>Estimated amount</strong>: you will adjust it when confirming.</li>
+<li>For a single due item (a yearly tax), choose <strong>Once</strong>.</li>
+</ol>
+<h3>Confirm, skip or pause</h3>
 <ul>
-<li><strong>Why is an amount « provisional »?</strong> The day's rate wasn't known yet. It is corrected at the next rates update.</li>
-<li><strong>An import shows rejected lines.</strong> The message says why and what to change in the import. You don't need to edit your file.</li>
-<li><strong>My file has no transactions.</strong> An export only holds the period chosen when exporting: export again with the whole period.</li>
+<li>In <strong>More › Due items</strong>, tap one: <strong>Confirm</strong> creates the transaction (amount and date adjustable), skipping ignores it this time.</li>
+<li><strong>Pause</strong> stops a recurring item without deleting it.</li>
+<li>A past due item not confirmed is <strong>late</strong>: it stays expected, without being counted as certain.</li>
+</ul>
+<p>The app can also suggest recurring items it found in your history: you accept or decline.</p>
+<h2>10. How to — debts, loans and third-party money</h2>
+<h3>Record a loan or a debt</h3>
+<ol>
+<li>Open <strong>More › Debts and loans</strong>, then <strong>New loan or debt</strong>.</li>
+<li>Choose the person, the direction (lend or borrow), the amount, the account and, if you want, a due date.</li>
+<li>For a repayment: open the debt, then record the repayment received or made.</li>
+</ol>
+<p>Neither the loan nor its repayment is an expense or income. Your net worth does not move: what you are owed is counted in it.</p>
+<h3>Write off a loan</h3>
+<p>If the person does not repay, open the debt and tap <strong>Write off</strong>. What is left becomes a real expense, and your net worth drops by that amount.</p>
+<h3>Handle money collected for someone</h3>
+<ol>
+<li>In <strong>More › Debts and loans</strong>, open the person.</li>
+<li>Record money you receive for them, then money you pay back.</li>
+<li>What is left to hand over shows in the <strong>Third-party money</strong> section.</li>
+</ol>
+<p><strong>Example</strong>: you collect 30.00 for a friend, then pay 10.00 back: 20.00 is left to hand over, shown separately and taken out of your net worth.</p>
+<h2>11. How to — goals, forecasts, simulations</h2>
+<h3>Create a goal</h3>
+<ol>
+<li>Open <strong>More › Goals</strong>, then <strong>New goal</strong>.</li>
+<li>Give a name, a target amount and a date.</li>
+<li>Choose the tracking: <strong>Linked accounts</strong> (the balance of a savings account) or <strong>Deposits</strong> (you note what you set aside).</li>
+<li>The app shows the effort per period. Money set aside is removed from available.</li>
+</ol>
+<h3>Read the forecast</h3>
+<p><strong>More › Forecast</strong> estimates the next periods (income, expenses, savings, net worth) from your recurring items and usual spending. It needs a few months of history.</p>
+<h3>Run a "What if?" simulation</h3>
+<ol>
+<li>Open <strong>More › What if?</strong>.</li>
+<li>Choose: a <strong>Purchase</strong> on a date, a <strong>Category</strong> going down or up by a percentage, or a <strong>Saving</strong>.</li>
+<li>The effect on the next 6 periods shows: nothing is saved.</li>
+<li>If you like the result, <strong>Create this budget</strong> or <strong>Create this goal</strong> turns it into a real budget or goal.</li>
+</ol>
+<p><strong>Example</strong>: "What if I spent 20% less on going out?"</p>
+<h2>12. How to — alerts, reminders, home</h2>
+<h3>Choose your alerts</h3>
+<p>In <strong>More › Settings</strong>:</p>
+<ul>
+<li>turn each alert type on or off: budget thresholds, late due items, negative projected balance, old provisional rates, exceptional expenses, probable duplicates;</li>
+<li>set the <strong>Budget warning threshold</strong>;</li>
+<li><strong>Notify new alerts</strong> sends a phone notification.</li>
+</ul>
+<p>Each alert shows only once. Find them all in <strong>More › Alerts</strong>.</p>
+<h3>Get reminders</h3>
+<ol>
+<li>In <strong>More › Settings</strong>, tap <strong>Allow notifications</strong>.</li>
+<li>Set <strong>Reminders</strong> (how long before a due item).</li>
+<li>Turn on <strong>Quiet hours</strong> to receive nothing at night.</li>
+</ol>
+<p>Reminders work without a network.</p>
+<h3>Customize home</h3>
+<p>At the bottom of Home, tap <strong>Customize home</strong>: tick the blocks to show and drag them to reorder.</p>
+<h2>13. How to — exchange rates</h2>
+<h3>Refresh rates</h3>
+<p>Open <strong>More › Exchange rates</strong>, then <strong>Refresh rates</strong>. The app fetches today's rate and fixes provisional conversions with the rate of their date.</p>
+<h3>Type a rate by hand</h3>
+<p>In <strong>More › Exchange rates</strong>, tap <strong>Manual rate</strong>: choose the two currencies, the date and the rate. It takes priority over the published rate.</p>
+<h3>Change the main currency</h3>
+<ol>
+<li>Open <strong>More › Settings › Main currency</strong> and choose the new currency.</li>
+<li>The app shows a preview: net worth before and after.</li>
+<li>Confirm, then type your password.</li>
+</ol>
+<p>All your transactions are recomputed at the rate of their day. Your accounts keep their currency and balances.</p>
+<h2>14. How to — import and export</h2>
+<h3>Import a history</h3>
+<ol>
+<li>Open <strong>More › Import</strong> and choose the file (Excel or CSV).</li>
+<li>The app recognizes exports from the reference app (with, optionally, the PDF for opening balances), Finance Intelligence exports, or asks which column holds what.</li>
+<li>Map each account in the file to an existing or new account, then the categories.</li>
+<li>Check the <strong>preview</strong>: nothing is saved before.</li>
+</ol>
+<p>Good to know:</p>
+<ul>
+<li><strong>Your current balances do not move</strong> if you import an older history: the preview shows the balances before and after.</li>
+<li><strong>Probable duplicates</strong>: a line that looks like a transaction already in the app is listed and not imported by default. Tick <strong>Import anyway</strong> for those that are truly separate transactions.</li>
+<li>An expense "CHANGE (EUR TO USD)" becomes an <strong>exchange</strong> to your account in the named currency.</li>
+<li>Missing rates are fetched online before the preview.</li>
+<li>An import can be cancelled later, from <strong>More › Import</strong>.</li>
+</ul>
+<h3>Export</h3>
+<p><strong>More › Export</strong>: choose the period and the format.</p>
+<ul>
+<li><strong>CSV</strong> or <strong>XLSX</strong>: your data, for a spreadsheet.</li>
+<li><strong>PDF</strong>: a report of the period (summary, chart, "Why?", transactions, private ones left out).</li>
+</ul>
+<h2>15. How to — backup and security</h2>
+<h3>Back up</h3>
+<ul>
+<li>The app makes an encrypted backup on the device every day.</li>
+<li><strong>More › Backup</strong>, <strong>Google Drive backup</strong> section: once on, one encrypted backup a day goes to <strong>your</strong> Google Drive, in a folder reserved for the app.</li>
+<li><strong>Export backup file</strong>: an encrypted copy wherever you want (PC, USB stick, email to yourself).</li>
+</ul>
+<h3>Restore a backup</h3>
+<ol>
+<li><strong>More › Backup › Restore a backup</strong>; on a new device, choose restore at first launch.</li>
+<li>Choose the backup (Google Drive or file).</li>
+<li>Type the password from that time, or your <strong>recovery key</strong>.</li>
+<li>Check the preview (number of transactions, accounts…) and confirm. A copy of the current state is kept first.</li>
+</ol>
+<h3>Protect access</h3>
+<p>In <strong>More › Settings</strong>:</p>
+<ul>
+<li><strong>Auto-lock</strong> after a delay;</li>
+<li><strong>Change password</strong>, <strong>Change PIN</strong>;</li>
+<li>unlock with your <strong>fingerprint</strong> (phone) or <strong>Windows Hello</strong> (PC);</li>
+<li><strong>Block screenshots</strong>;</li>
+<li><strong>New recovery key</strong>: write it down and keep it off the device.</li>
+</ul>
+<p>On Home, the eye turns on <strong>Discreet mode</strong>: amounts are hidden.</p>
+<h3>Close a period and clean the history</h3>
+<ul>
+<li><strong>Period closing</strong>: a closed period can no longer be changed (no new entries, no import). You can reopen it.</li>
+<li><strong>Purge change history</strong>: deletes the log of old changes. Your password is asked.</li>
+</ul>
+<h3>Delete the profile</h3>
+<ol>
+<li><strong>More › Settings › Delete profile</strong>.</li>
+<li>Type your password, then the word <strong>DELETE</strong>. Tick <strong>Keep my Google Drive backups</strong> to keep them.</li>
+<li>The app creates a <strong>last encrypted backup</strong> and asks where to save it. You can open it again with your password or recovery key.</li>
+<li>Everything is then erased from the device.</li>
+</ol>
+<h2>16. Questions</h2>
+<ul>
+<li><strong>Why is an amount "provisional"?</strong> The day's rate was not known yet. It is fixed at the next rate refresh.</li>
+<li><strong>Why did my net worth not drop when I lent money?</strong> Because the money is owed to you: it still counts in your net worth. The account balance and your available did drop.</li>
+<li><strong>An "Offline" banner shows.</strong> Everything works, except refreshing rates (the last known rate is used) and the Drive backup, which will go at the next connection.</li>
+<li><strong>An import shows rejected lines.</strong> The message gives the reason and what to change in the import. Your file does not need to change.</li>
+<li><strong>My file has no transactions.</strong> An export only holds the period chosen when exporting: export again with the whole period you want.</li>
+<li><strong>Text is too large.</strong> The app follows your phone's font size and caps it above a certain size.</li>
 </ul>
   </section>
 </main>

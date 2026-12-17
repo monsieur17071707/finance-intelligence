@@ -6,6 +6,8 @@ main { max-width: 680px; margin: 48px auto; padding: 32px; background: #fff; bor
   background: linear-gradient(135deg, #2b3fd0, #5b3cc4); }
 h1 { font-size: 28px; margin: 16px 0 8px; }
 h2 { font-size: 18px; margin: 28px 0 6px; }
+h3 { font-size: 15px; margin: 20px 0 4px; }
+ol { padding-left: 22px; }
 .lead, .muted { color: var(--muted); }
 a { color: var(--primary); }
 .links { margin-top: 24px; }
