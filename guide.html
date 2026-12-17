@@ -3,14 +3,14 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Guide d'utilisation — Finance Intelligence</title>
+<title>Guide d'utilisation — FinIntel</title>
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 <main>
-  <p class="links"><a href="./">← Finance Intelligence</a> · <a href="#en">English</a></p>
+  <p class="links"><a href="./">← FinIntel</a> · <a href="#en">English</a></p>
 <h1 id="fr">Guide d'utilisation</h1>
-<p>Finance Intelligence est un tableau de bord de tes finances personnelles. Tout reste chiffré sur ton appareil : il n'y a aucun serveur. Les exemples de ce guide utilisent des montants inventés.</p>
+<p>FinIntel est un tableau de bord de tes finances personnelles. Tout reste chiffré sur ton appareil : il n'y a aucun serveur. Les exemples de ce guide utilisent des montants inventés.</p>
 <p>La première partie explique les notions. La seconde, <strong>Comment faire</strong>, donne une fiche pas à pas pour chaque fonction.</p>
 <h2>1. Les notions de base</h2>
 <ul>
@@ -255,7 +255,7 @@
 <h3>Importer un historique</h3>
 <ol>
 <li>Ouvre <strong>Plus › Importer</strong> et choisis le fichier (Excel ou CSV).</li>
-<li>L'app reconnaît les exports de l'application de référence (avec, en option, le PDF pour les soldes d'ouverture), ceux de Finance Intelligence, ou te demande quelle colonne contient quoi.</li>
+<li>L'app reconnaît les exports de l'application de référence (avec, en option, le PDF pour les soldes d'ouverture), ceux de FinIntel, ou te demande quelle colonne contient quoi.</li>
 <li>Associe chaque compte du fichier à un compte existant ou nouveau, puis les catégories.</li>
 <li>Vérifie l'<strong>aperçu</strong> : rien n'est enregistré avant.</li>
 </ol>
@@ -307,8 +307,23 @@
 <li><strong>Plus › Paramètres › Supprimer le profil</strong>.</li>
 <li>Tape ton mot de passe, puis le mot <strong>SUPPRIMER</strong>. Coche <strong>Garder mes sauvegardes Google Drive</strong> si tu veux les conserver.</li>
 <li>L'app crée une <strong>dernière sauvegarde chiffrée</strong> et te demande où l'enregistrer. Tu pourras la rouvrir avec ton mot de passe ou ta clé de secours.</li>
-<li>Tout est ensuite effacé de l'appareil.</li>
+<li>Tout est ensuite effacé de l'appareil. S'il était synchronisé, il quitte aussi la synchronisation.</li>
 </ol>
+<h3>Synchroniser plusieurs appareils</h3>
+<p>Pour retrouver les mêmes données sur ton téléphone et ton ordinateur. Elles passent par le dossier réservé à l'app dans <strong>ton</strong> Google Drive, chiffrées avant l'envoi. Ce n'est pas instantané : compte environ une minute, avec Internet sur les deux appareils.</p>
+<ol>
+<li>Sur le premier appareil : <strong>Plus › Appareils et synchronisation</strong>, donne-lui un nom, puis <strong>Activer sur cet appareil</strong> et connecte ton compte Google.</li>
+<li>Sur le deuxième appareil : <strong>Plus › Appareils et synchronisation › Rejoindre mes autres appareils</strong>. Sur une installation neuve, choisis plutôt <strong>Rejoindre mes appareils</strong> au premier lancement. Un code s'affiche.</li>
+<li>Sur le premier appareil, une demande d'accès apparaît (bandeau en haut de l'écran). Vérifie que le code est le même, puis <strong>Accepter</strong>.</li>
+<li>Le deuxième appareil reçoit toutes les données. Sur un appareil qui avait déjà des données, elles sont remplacées (une copie locale est faite avant). Sur une installation neuve, tape le mot de passe de tes autres appareils.</li>
+</ol>
+<p>Ensuite :</p>
+<ul>
+<li><strong>Conflit</strong> : si la même information a été modifiée différemment sur deux appareils avant qu'ils se synchronisent, rien n'est écrasé. Un bandeau te le signale : choisis <strong>Garder cet appareil</strong> ou <strong>Prendre l'autre</strong>. Si les deux appareils ont changé des choses différentes (le nom sur l'un, la couleur sur l'autre), les deux changements sont gardés.</li>
+<li>Chaque appareil garde ses propres réglages d'affichage, de rappels et de sauvegarde.</li>
+<li><strong>Retirer un appareil</strong> (perdu, vendu) : depuis un autre appareil, <strong>Retirer</strong> dans la liste. Il ne reçoit plus rien de nouveau. Ce qu'il a déjà reçu reste dessus : protège-le par ton mot de passe, ou supprime le profil dessus si tu l'as encore.</li>
+<li>Si un appareil a une version plus récente de l'app, mets les autres à jour : l'app te le dit.</li>
+</ul>
 <h2>16. Questions fréquentes</h2>
 <ul>
 <li><strong>Pourquoi un montant est-il « provisoire » ?</strong> Le taux du jour n'était pas encore connu. Il est corrigé à la prochaine mise à jour des taux.</li>
@@ -320,7 +335,7 @@
 </ul>
   <section id="en">
 <h1 id="en-guide">User guide</h1>
-<p>Finance Intelligence is a dashboard for your personal finances. Everything stays encrypted on your device: there is no server. The examples in this guide use made-up amounts.</p>
+<p>FinIntel is a dashboard for your personal finances. Everything stays encrypted on your device: there is no server. The examples in this guide use made-up amounts.</p>
 <p>The first part explains the ideas. The second, <strong>How to</strong>, gives a step-by-step sheet for each feature.</p>
 <h2>1. The basics</h2>
 <ul>
@@ -565,7 +580,7 @@
 <h3>Import a history</h3>
 <ol>
 <li>Open <strong>More › Import</strong> and choose the file (Excel or CSV).</li>
-<li>The app recognizes exports from the reference app (with, optionally, the PDF for opening balances), Finance Intelligence exports, or asks which column holds what.</li>
+<li>The app recognizes exports from the reference app (with, optionally, the PDF for opening balances), FinIntel exports, or asks which column holds what.</li>
 <li>Map each account in the file to an existing or new account, then the categories.</li>
 <li>Check the <strong>preview</strong>: nothing is saved before.</li>
 </ol>
@@ -617,8 +632,23 @@
 <li><strong>More › Settings › Delete profile</strong>.</li>
 <li>Type your password, then the word <strong>DELETE</strong>. Tick <strong>Keep my Google Drive backups</strong> to keep them.</li>
 <li>The app creates a <strong>last encrypted backup</strong> and asks where to save it. You can open it again with your password or recovery key.</li>
-<li>Everything is then erased from the device.</li>
+<li>Everything is then erased from the device. If it was synced, it also leaves sync.</li>
 </ol>
+<h3>Sync several devices</h3>
+<p>To keep the same data on your phone and your computer. It goes through the app's private folder in <strong>your</strong> Google Drive, encrypted before it leaves the device. It is not instant: allow about a minute, with Internet on both devices.</p>
+<ol>
+<li>On the first device: <strong>More › Devices and sync</strong>, give it a name, then <strong>Turn on for this device</strong> and connect your Google account.</li>
+<li>On the second device: <strong>More › Devices and sync › Join my other devices</strong>. On a new install, choose <strong>Join my devices</strong> at first launch instead. A code appears.</li>
+<li>On the first device, an access request appears (banner at the top of the screen). Check that the code matches, then <strong>Accept</strong>.</li>
+<li>The second device receives all the data. On a device that already had data, it is replaced (a local copy is made first). On a new install, type the password of your other devices.</li>
+</ol>
+<p>Then:</p>
+<ul>
+<li><strong>Conflict</strong>: if the same information was changed differently on two devices before they synced, nothing is overwritten. A banner tells you: choose <strong>Keep this device's</strong> or <strong>Take the other</strong>. If the two devices changed different things (the name on one, the color on the other), both changes are kept.</li>
+<li>Each device keeps its own display, reminder and backup settings.</li>
+<li><strong>Remove a device</strong> (lost, sold): from another device, <strong>Remove</strong> in the list. It receives nothing new. What it already received stays on it: it is protected by your password, or delete the profile on it if you still have it.</li>
+<li>If a device runs a newer version of the app, update the others: the app tells you.</li>
+</ul>
 <h2>16. Questions</h2>
 <ul>
 <li><strong>Why is an amount "provisional"?</strong> The day's rate was not known yet. It is fixed at the next rate refresh.</li>
