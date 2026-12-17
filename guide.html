@@ -12,7 +12,7 @@
 <h1 id="fr">Guide d'utilisation</h1>
 <p>FinIntel est un tableau de bord de tes finances personnelles. Tout reste chiffré sur ton appareil : il n'y a aucun serveur. Les exemples de ce guide utilisent des montants inventés.</p>
 <p>La première partie explique les notions. La seconde, <strong>Comment faire</strong>, donne une fiche pas à pas pour chaque fonction.</p>
-<h2>1. Les notions de base</h2>
+<details class="chapter" name="fr-ch"><summary>1. Les notions de base</summary>
 <ul>
 <li><strong>Devise principale</strong> : la devise dans laquelle l'app fait ses totaux, analyses et prévisions (par exemple EUR). Chaque compte garde sa propre devise.</li>
 <li><strong>Compte</strong> : un endroit où se trouve ton argent (espèces, banque, carte, mobile money…). Son solde est toujours calculé à partir de ses opérations : tu ne le tapes jamais directement.</li>
@@ -21,14 +21,16 @@
 <li><strong>Patrimoine</strong> : tes comptes, plus ce qu'on te doit, moins ce que tu dois et l'argent de tiers que tu gardes. Prêter de l'argent ne le fait donc pas baisser : l'argent a seulement changé de forme.</li>
 <li><strong>Disponible</strong> : ce que tu peux encore dépenser d'ici la fin de la période sans toucher à ce qui est prévu.</li>
 </ul>
-<h2>2. L'accueil</h2>
+</details>
+<details class="chapter" name="fr-ch"><summary>2. L'accueil</summary>
 <ul>
 <li><strong>Disponible</strong> : soldes des comptes inclus + revenus attendus − dépenses prévues − ce qui reste dans tes budgets − tes objectifs − ta marge de sécurité. Touche le <strong>i</strong> pour voir chaque terme.</li>
 <li><strong>Dépensable par jour</strong> : le disponible divisé par le nombre de jours restants, aujourd'hui compris.</li>
 <li><strong>Bilan de la période</strong> : revenus réels, dépenses réelles et leur différence.</li>
 <li><strong>Comptes</strong> : pour chaque compte, la <strong>fin de période</strong> (solde + opérations prévues) et, quand l'app a assez d'historique, la fin de période <strong>estimée avec tes dépenses habituelles</strong>.</li>
 </ul>
-<h2>3. Analyse et « Pourquoi ? »</h2>
+</details>
+<details class="chapter" name="fr-ch"><summary>3. Analyse et « Pourquoi ? »</summary>
 <ul>
 <li><strong>Verdict</strong> : un mot pour résumer la période (bonne, normale, difficile), avec le détail du calcul.</li>
 <li><strong>Évolution</strong> : revenus et dépenses période par période, et la courbe de ton patrimoine. Touche une barre ou un montant abrégé (« 4,8 M ») pour voir le montant exact.</li>
@@ -36,7 +38,8 @@
 <li><strong>Répartition</strong> : où va ton argent, catégorie par catégorie.</li>
 <li><strong>Pourquoi ?</strong> : explique ce qui a changé par rapport à la période précédente (ou à ton habitude), sur les mêmes jours.</li>
 </ul>
-<h2>4. Devises et taux de change</h2>
+</details>
+<details class="chapter" name="fr-ch"><summary>4. Devises et taux de change</summary>
 <p>Pour convertir un montant dans ta devise principale, l'app prend, dans l'ordre :</p>
 <ul>
 <li>ton <strong>taux réel</strong> du jour (celui d'un change que tu as saisi) ;</li>
@@ -44,8 +47,9 @@
 <li>le <strong>taux publié</strong> pour ce jour-là (récupéré sur Internet : seuls des codes de devise et des dates sont envoyés) ;</li>
 <li>à défaut, le <strong>dernier taux connu</strong> : la conversion est marquée « provisoire », puis corrigée automatiquement quand le bon taux arrive.</li>
 </ul>
-<h2>5. Comment faire — mise en route</h2>
-<h3>Créer un compte</h3>
+</details>
+<details class="chapter" name="fr-ch"><summary>5. Comment faire — mise en route</summary>
+<details class="sheet" name="fr-ch4"><summary>Créer un compte</summary>
 <ol>
 <li>Ouvre <strong>Plus › Comptes</strong>, puis touche <strong>Ajouter un compte</strong>.</li>
 <li>Donne un nom, un type (espèces, banque…) et une devise.</li>
@@ -53,21 +57,25 @@
 <li>Choisis s'il compte dans le <strong>disponible</strong> et dans le <strong>patrimoine</strong>. Une épargne qu'on ne touche pas peut être exclue du disponible.</li>
 </ol>
 <p><strong>Exemple</strong> : « Banque », EUR, solde d'ouverture 1 250,00 au 1er mars.</p>
-<h3>Créer une catégorie ou une sous-catégorie</h3>
+</details>
+<details class="sheet" name="fr-ch4"><summary>Créer une catégorie ou une sous-catégorie</summary>
 <ol>
 <li>Ouvre <strong>Plus › Catégories</strong>.</li>
 <li>Touche <strong>Ajouter une catégorie</strong>. Pour une sous-catégorie, choisis la catégorie parente.</li>
 <li>Choisis un nom et une icône. Une catégorie principale reçoit automatiquement une couleur libre. La pipette, en fin de palette, permet une <strong>couleur personnalisée</strong> : l'app te prévient si elle ressemble trop à une couleur déjà prise.</li>
 </ol>
 <p>Pour supprimer une catégorie déjà utilisée, l'app te demande une catégorie de remplacement.</p>
-<h3>Choisir le début de la période</h3>
+</details>
+<details class="sheet" name="fr-ch4"><summary>Choisir le début de la période</summary>
 <ol>
 <li>Ouvre <strong>Plus › Paramètres</strong>.</li>
 <li>Touche <strong>Jour de début de période</strong> et choisis un jour de 1 à 28, ou <strong>Dernier jour du mois</strong>.</li>
 </ol>
 <p><strong>Exemple</strong> : ton salaire arrive le 25 ; avec le 25, ta période va du 25 au 24 du mois suivant.</p>
-<h2>6. Comment faire — saisir</h2>
-<h3>Saisir une dépense ou un revenu</h3>
+</details>
+</details>
+<details class="chapter" name="fr-ch"><summary>6. Comment faire — saisir</summary>
+<details class="sheet" name="fr-ch5"><summary>Saisir une dépense ou un revenu</summary>
 <ol>
 <li>Touche le bouton <strong>+</strong>.</li>
 <li>Choisis <strong>Dépense</strong> ou <strong>Revenu</strong>, tape le montant.</li>
@@ -76,14 +84,16 @@
 <li>Touche <strong>Enregistrer</strong>.</li>
 </ol>
 <p><strong>Exemple</strong> : tu tapes « Bou », l'app propose « Boulangerie, pain et croissants » avec la catégorie Alimentation.</p>
-<h3>Enregistrer un transfert entre tes comptes</h3>
+</details>
+<details class="sheet" name="fr-ch5"><summary>Enregistrer un transfert entre tes comptes</summary>
 <ol>
 <li>Touche <strong>+</strong>, puis <strong>Transfert</strong>.</li>
 <li>Choisis le compte de départ, le compte d'arrivée (même devise) et le montant.</li>
 <li>Ajoute des <strong>frais</strong> si le transfert en a coûté : ils sont comptés comme une dépense liée.</li>
 </ol>
 <p>Un transfert n'est ni une dépense ni un revenu. S'il va vers un compte exclu du disponible ou du patrimoine, il est marqué « sortie du périmètre ».</p>
-<h3>Enregistrer un change de devises</h3>
+</details>
+<details class="sheet" name="fr-ch5"><summary>Enregistrer un change de devises</summary>
 <ol>
 <li>Touche <strong>+</strong>, puis <strong>Change</strong>.</li>
 <li>Choisis le compte qui envoie et le compte qui reçoit (devises différentes).</li>
@@ -91,59 +101,69 @@
 <li>L'app en déduit ton taux réel, utilisé en priorité pour ce jour-là.</li>
 </ol>
 <p><strong>Exemple</strong> : 100,00 EUR envoyés, 107,50 USD reçus.</p>
-<h3>Répartir une opération sur plusieurs catégories</h3>
+</details>
+<details class="sheet" name="fr-ch5"><summary>Répartir une opération sur plusieurs catégories</summary>
 <ol>
 <li>Dans la saisie, ouvre <strong>Options avancées</strong>, puis <strong>Ventiler sur plusieurs catégories</strong>.</li>
 <li>Choisis une catégorie et un montant par ligne, ou active la répartition <strong>en %</strong>.</li>
 <li>Le reste à répartir doit arriver à zéro avant d'enregistrer.</li>
 </ol>
 <p><strong>Exemple</strong> : un ticket de supermarché de 80,00 : 60 % Alimentation, 40 % Maison.</p>
-<h3>Saisir un montant pas encore connu (provisoire)</h3>
+</details>
+<details class="sheet" name="fr-ch5"><summary>Saisir un montant pas encore connu (provisoire)</summary>
 <ol>
 <li>Dans la saisie, ouvre <strong>Options avancées</strong> et coche <strong>Provisoire</strong>.</li>
 <li>Tape une estimation.</li>
 <li>Quand le montant réel est connu (relevé de carte), ouvre l'opération et confirme le montant exact. Au bout de 3 jours, une alerte te rappelle les montants encore provisoires.</li>
 </ol>
 <p>Pratique pour un paiement par carte dans une autre devise.</p>
-<h3>Étaler une dépense sur plusieurs mois</h3>
+</details>
+<details class="sheet" name="fr-ch5"><summary>Étaler une dépense sur plusieurs mois</summary>
 <ol>
 <li>Dans <strong>Options avancées</strong>, choisis <strong>Étaler sur</strong> et le nombre de mois.</li>
 <li>Le solde du compte bouge à la date réelle, mais les analyses comptent une part égale chaque mois.</li>
 </ol>
 <p><strong>Exemple</strong> : une assurance annuelle de 240,00 comptée 20,00 par mois.</p>
-<h3>Enregistrer le remboursement d'un achat</h3>
+</details>
+<details class="sheet" name="fr-ch5"><summary>Enregistrer le remboursement d'un achat</summary>
 <ol>
 <li>Ouvre l'achat d'origine, puis touche <strong>Remboursement d'achat</strong>.</li>
 <li>Tape le montant remboursé.</li>
 <li>Par défaut, le remboursement réduit la dépense du mois de l'achat. Coche <strong>Compter à la date de réception</strong> pour l'inverse.</li>
 </ol>
-<h3>Copier une opération ou utiliser un modèle</h3>
+</details>
+<details class="sheet" name="fr-ch5"><summary>Copier une opération ou utiliser un modèle</summary>
 <ul>
 <li><strong>Copier</strong> : ouvre une opération et touche <strong>Copier</strong>. La saisie est préremplie, à la date du jour.</li>
 <li><strong>Enregistrer un modèle</strong> : pendant une saisie, touche l'icône de signet en haut et donne un nom (« Loyer », « Recharge téléphone »).</li>
 <li><strong>Utiliser un modèle</strong> : tes modèles s'affichent en haut de la saisie ; touche-en un pour préremplir. Appui long pour le supprimer.</li>
 </ul>
-<h3>Pièces jointes, balises, opération privée</h3>
+</details>
+<details class="sheet" name="fr-ch5"><summary>Pièces jointes, balises, opération privée</summary>
 <p>Dans <strong>Options avancées</strong> :</p>
 <ul>
 <li><strong>Pièces jointes</strong> : une photo du ticket, par exemple.</li>
 <li><strong>Balises</strong> : regroupe des opérations de catégories différentes (« Vacances », « Mariage »). Ajoute une balise, puis filtre par balise dans Transactions.</li>
 <li><strong>Privée</strong> : l'opération est masquée dans les rapports PDF.</li>
 </ul>
-<h3>Corriger ou supprimer une opération</h3>
+</details>
+<details class="sheet" name="fr-ch5"><summary>Corriger ou supprimer une opération</summary>
 <ol>
 <li>Touche l'opération dans <strong>Transactions</strong>.</li>
 <li>Modifie-la, ou supprime-la : elle passe dans la <strong>Corbeille</strong> (Plus › Corbeille) pendant 30 jours.</li>
 <li><strong>Historique</strong> montre chaque modification ; <strong>Revenir à avant</strong> en annule une.</li>
 </ol>
-<h3>Chercher, filtrer et trier</h3>
+</details>
+<details class="sheet" name="fr-ch5"><summary>Chercher, filtrer et trier</summary>
 <ul>
 <li>Dans <strong>Transactions</strong>, la recherche porte sur les commentaires.</li>
 <li>Le bouton de filtre limite par période, compte, catégorie, personne, balise ou type de flux.</li>
 <li>Le bouton de tri classe par date ou par montant.</li>
 </ul>
-<h2>7. Comment faire — garder des soldes justes</h2>
-<h3>Rapprocher un compte</h3>
+</details>
+</details>
+<details class="chapter" name="fr-ch"><summary>7. Comment faire — garder des soldes justes</summary>
+<details class="sheet" name="fr-ch6"><summary>Rapprocher un compte</summary>
 <ol>
 <li>Ouvre <strong>Plus › Comptes</strong>, puis le compte.</li>
 <li>Touche <strong>Mettre à jour le solde</strong>.</li>
@@ -152,10 +172,13 @@
 </ol>
 <p><strong>Exemple</strong> : l'app dit 280,00, ton portefeuille contient 235,00 : 45,00 passent en Non identifié.</p>
 <p>Tu peux régler un <strong>Rappel de rapprochement</strong> (chaque semaine ou chaque mois) dans les réglages du compte : le jour venu, une notification et une alerte te le rappellent. La fiche du compte affiche la date du prochain.</p>
-<h3>Traiter un doublon</h3>
+</details>
+<details class="sheet" name="fr-ch6"><summary>Traiter un doublon</summary>
 <p>Si une opération ressemble à une autre (même compte, même montant, 2 jours d'écart au plus, commentaire semblable), une <strong>alerte de doublon</strong> apparaît. Ouvre-la, puis supprime l'une des deux, ou indique que ce n'est pas un doublon : la paire ne sera plus signalée.</p>
-<h2>8. Comment faire — budgets</h2>
-<h3>Créer un budget</h3>
+</details>
+</details>
+<details class="chapter" name="fr-ch"><summary>8. Comment faire — budgets</summary>
+<details class="sheet" name="fr-ch7"><summary>Créer un budget</summary>
 <ol>
 <li>Ouvre l'onglet <strong>Budgets</strong>, puis <strong>Nouveau budget</strong>.</li>
 <li>Choisis une ou plusieurs catégories et un montant par période.</li>
@@ -163,55 +186,67 @@
 <li>Option : <strong>Reporter le reste</strong> : ce qui reste (ou ce qui dépasse) passe à la période suivante.</li>
 </ol>
 <p><strong>Exemple</strong> : Alimentation, 300,00 par mois.</p>
-<h3>Lire et modifier un budget</h3>
+</details>
+<details class="sheet" name="fr-ch7"><summary>Lire et modifier un budget</summary>
 <ul>
 <li>La barre devient orange au seuil d'avertissement (80 % par défaut, réglable dans Paramètres), rouge au-delà de 100 %.</li>
 <li><strong>Projeté</strong> : ce que tu auras dépensé en fin de période au rythme actuel.</li>
 <li><strong>Modifier le budget</strong> : choisis si le changement vaut depuis le début de la période en cours ou à partir de maintenant. Les périodes passées gardent leur ancien montant.</li>
 </ul>
-<h2>9. Comment faire — échéances et récurrences</h2>
-<h3>Créer une récurrence</h3>
+</details>
+</details>
+<details class="chapter" name="fr-ch"><summary>9. Comment faire — échéances et récurrences</summary>
+<details class="sheet" name="fr-ch8"><summary>Créer une récurrence</summary>
 <ol>
 <li>Ouvre <strong>Plus › Récurrences</strong>, puis <strong>Nouvelle échéance</strong>.</li>
 <li>Choisis le type (dépense, revenu, transfert), le compte, la catégorie, le montant et la fréquence (par exemple chaque mois le 5).</li>
 <li>Pour une facture variable, coche <strong>Montant estimé</strong> : tu l'ajusteras à la confirmation.</li>
 <li>Pour une échéance unique (une taxe annuelle), choisis <strong>Une seule fois</strong>.</li>
 </ol>
-<h3>Confirmer, sauter ou suspendre</h3>
+</details>
+<details class="sheet" name="fr-ch8"><summary>Confirmer, sauter ou suspendre</summary>
 <ul>
 <li>Dans <strong>Plus › Échéances</strong>, touche une échéance : <strong>Confirmer</strong> crée l'opération (montant et date ajustables), <strong>Sauter cette fois</strong> l'ignore.</li>
 <li><strong>Suspendre</strong> arrête une récurrence sans la supprimer.</li>
 <li>Une échéance passée non confirmée est <strong>en retard</strong> : elle reste attendue, sans être comptée comme certaine.</li>
 </ul>
 <p>L'app peut aussi te proposer des récurrences repérées dans ton historique : tu acceptes ou tu refuses.</p>
-<h2>10. Comment faire — dettes, prêts et argent de tiers</h2>
-<h3>Enregistrer un prêt ou une dette</h3>
+</details>
+</details>
+<details class="chapter" name="fr-ch"><summary>10. Comment faire — dettes, prêts et argent de tiers</summary>
+<details class="sheet" name="fr-ch9"><summary>Enregistrer un prêt ou une dette</summary>
 <ol>
 <li>Ouvre <strong>Plus › Dettes et prêts</strong>, puis <strong>Nouveau prêt ou dette</strong>.</li>
 <li>Choisis la personne, le sens (<strong>Prêter</strong> ou <strong>Emprunter</strong>), le montant, le compte et, si tu veux, une échéance.</li>
 <li>Pour un remboursement : ouvre la dette, puis <strong>Remboursement reçu</strong> ou <strong>Je rembourse</strong>.</li>
 </ol>
 <p>Ni le prêt ni le remboursement ne sont des dépenses ou des revenus. Ton patrimoine ne bouge pas : ce qu'on te doit y est compté.</p>
-<h3>Annuler une créance</h3>
+</details>
+<details class="sheet" name="fr-ch9"><summary>Annuler une créance</summary>
 <p>Si la personne ne rembourse pas, ouvre la dette et touche <strong>Annuler la créance</strong>. Le reste dû devient une dépense réelle, et ton patrimoine baisse d'autant.</p>
-<h3>Gérer de l'argent collecté pour quelqu'un</h3>
+</details>
+<details class="sheet" name="fr-ch9"><summary>Gérer de l'argent collecté pour quelqu'un</summary>
 <ol>
 <li>Dans <strong>Plus › Dettes et prêts</strong>, ouvre la personne.</li>
 <li>Touche <strong>Je reçois pour elle</strong> quand tu encaisses, <strong>Je reverse</strong> quand tu rends l'argent.</li>
 <li>Le reste à reverser apparaît dans la section <strong>Argent de tiers</strong>.</li>
 </ol>
 <p><strong>Exemple</strong> : tu collectes 30,00 pour un ami, puis tu lui en reverses 10,00 : il reste 20,00 à reverser, affiché à part et retiré de ton patrimoine.</p>
-<h2>11. Comment faire — objectifs, prévisions, simulations</h2>
-<h3>Créer un objectif</h3>
+</details>
+</details>
+<details class="chapter" name="fr-ch"><summary>11. Comment faire — objectifs, prévisions, simulations</summary>
+<details class="sheet" name="fr-ch10"><summary>Créer un objectif</summary>
 <ol>
 <li>Ouvre <strong>Plus › Objectifs</strong>, puis <strong>Nouvel objectif</strong>.</li>
 <li>Donne un nom, une somme cible et une date.</li>
 <li>Choisis le suivi : <strong>Comptes liés</strong> (le solde d'un compte épargne) ou <strong>Versements</strong> (tu notes ce que tu mets de côté avec <strong>Mettre de côté</strong>).</li>
 <li>L'app indique l'effort par période. L'argent réservé est retiré de ton disponible.</li>
 </ol>
-<h3>Lire les prévisions</h3>
+</details>
+<details class="sheet" name="fr-ch10"><summary>Lire les prévisions</summary>
 <p><strong>Plus › Prévisions</strong> estime les prochaines périodes (revenus, dépenses, épargne, patrimoine) à partir de tes récurrences et de tes dépenses habituelles. Il faut quelques mois d'historique.</p>
-<h3>Faire une simulation « Et si ? »</h3>
+</details>
+<details class="sheet" name="fr-ch10"><summary>Faire une simulation « Et si ? »</summary>
 <ol>
 <li>Ouvre <strong>Plus › Et si ?</strong>.</li>
 <li>Choisis : un <strong>Achat</strong> à une date, une <strong>Catégorie</strong> qui baisse ou monte d'un pourcentage, ou une <strong>Épargne</strong>.</li>
@@ -219,8 +254,10 @@
 <li>Si le résultat te convient, <strong>Créer ce budget</strong> ou <strong>Créer cet objectif</strong> le transforme en vrai budget ou objectif.</li>
 </ol>
 <p><strong>Exemple</strong> : « Et si je dépensais 20 % de moins en sorties ? »</p>
-<h2>12. Comment faire — alertes, rappels, accueil</h2>
-<h3>Choisir ses alertes</h3>
+</details>
+</details>
+<details class="chapter" name="fr-ch"><summary>12. Comment faire — alertes, rappels, accueil</summary>
+<details class="sheet" name="fr-ch11"><summary>Choisir ses alertes</summary>
 <p>Dans <strong>Plus › Paramètres</strong> :</p>
 <ul>
 <li>active ou coupe chaque type d'alerte : seuils de budget, échéances en retard, solde projeté négatif, taux provisoires anciens, dépenses exceptionnelles, doublons probables, montants provisoires à confirmer, rapprochements à faire, sauvegarde hors de l'appareil en retard ;</li>
@@ -228,31 +265,40 @@
 <li><strong>Notifier les nouvelles alertes</strong> envoie une notification sur le téléphone.</li>
 </ul>
 <p>Chaque alerte n'apparaît qu'une fois. Retrouve-les toutes dans <strong>Plus › Alertes</strong>.</p>
-<h3>Recevoir des rappels</h3>
+</details>
+<details class="sheet" name="fr-ch11"><summary>Recevoir des rappels</summary>
 <ol>
 <li>Dans <strong>Plus › Paramètres</strong>, touche <strong>Autoriser les notifications</strong>.</li>
 <li>Règle <strong>Rappels</strong> (combien de temps avant une échéance).</li>
 <li>Active les <strong>Heures calmes</strong> pour ne rien recevoir la nuit.</li>
 </ol>
 <p>Les rappels couvrent les échéances, les dettes, la date visée de tes objectifs et les rapprochements. Ils fonctionnent sans réseau.</p>
-<h3>Personnaliser l'accueil</h3>
+</details>
+<details class="sheet" name="fr-ch11"><summary>Personnaliser l'accueil</summary>
 <p>En bas de l'accueil, touche <strong>Personnaliser l'accueil</strong> : coche les blocs à afficher et fais-les glisser pour changer leur ordre.</p>
-<h2>13. Comment faire — taux de change</h2>
-<h3>Mettre à jour les taux</h3>
+</details>
+</details>
+<details class="chapter" name="fr-ch"><summary>13. Comment faire — taux de change</summary>
+<details class="sheet" name="fr-ch12"><summary>Mettre à jour les taux</summary>
 <p>Ouvre <strong>Plus › Taux de change</strong>, puis <strong>Mettre à jour les taux</strong>. L'app récupère le taux du jour et corrige les conversions provisoires avec le taux de leur date.</p>
-<h3>Saisir un taux à la main</h3>
+</details>
+<details class="sheet" name="fr-ch12"><summary>Saisir un taux à la main</summary>
 <p>Dans <strong>Plus › Taux de change</strong>, touche <strong>Taux manuel</strong> : choisis les deux devises, la date et le taux. Il passe avant le taux publié.</p>
-<h3>Choisir les taux du patrimoine</h3>
+</details>
+<details class="sheet" name="fr-ch12"><summary>Choisir les taux du patrimoine</summary>
 <p>Dans <strong>Plus › Paramètres</strong>, <strong>Taux pour le patrimoine</strong> : tes taux réels de moins de 30 jours (par défaut) ou de moins de 7 jours, sinon le taux publié ; ou toujours le taux publié. Cela ne change que la conversion de tes comptes en devise étrangère dans le patrimoine.</p>
-<h3>Changer de devise principale</h3>
+</details>
+<details class="sheet" name="fr-ch12"><summary>Changer de devise principale</summary>
 <ol>
 <li>Ouvre <strong>Plus › Paramètres › Devise principale</strong> et choisis la nouvelle devise.</li>
 <li>L'app montre un aperçu : patrimoine avant et après.</li>
 <li>Confirme, puis tape ton mot de passe.</li>
 </ol>
 <p>Toutes tes opérations sont recalculées au taux de leur jour. Tes comptes gardent leur devise et leurs soldes.</p>
-<h2>14. Comment faire — importer et exporter</h2>
-<h3>Importer un historique</h3>
+</details>
+</details>
+<details class="chapter" name="fr-ch"><summary>14. Comment faire — importer et exporter</summary>
+<details class="sheet" name="fr-ch13"><summary>Importer un historique</summary>
 <ol>
 <li>Ouvre <strong>Plus › Importer</strong> et choisis le fichier (Excel ou CSV).</li>
 <li>L'app reconnaît les exports de l'application de référence (avec, en option, le PDF pour les soldes d'ouverture), ceux de FinIntel, ou te demande quelle colonne contient quoi.</li>
@@ -267,27 +313,32 @@
 <li>Les taux manquants sont récupérés sur Internet avant l'aperçu.</li>
 <li>Un import peut être annulé ensuite, depuis <strong>Plus › Importer</strong>.</li>
 </ul>
-<h3>Exporter</h3>
+</details>
+<details class="sheet" name="fr-ch13"><summary>Exporter</summary>
 <p><strong>Plus › Exporter</strong> : choisis la période et le format.</p>
 <ul>
 <li><strong>CSV</strong> ou <strong>XLSX</strong> : tes données, pour un tableur.</li>
 <li><strong>PDF</strong> : un rapport de la période (synthèse, graphique, « Pourquoi ? », opérations, sans les opérations privées).</li>
 </ul>
-<h2>15. Comment faire — sauvegarde et sécurité</h2>
-<h3>Sauvegarder</h3>
+</details>
+</details>
+<details class="chapter" name="fr-ch"><summary>15. Comment faire — sauvegarde et sécurité</summary>
+<details class="sheet" name="fr-ch14"><summary>Sauvegarder</summary>
 <ul>
 <li>L'app fait chaque jour une sauvegarde chiffrée sur l'appareil.</li>
 <li><strong>Plus › Sauvegarde</strong>, section <strong>Sauvegarde Google Drive</strong> : une fois activée, une sauvegarde chiffrée par jour dans <strong>ton</strong> Google Drive, dans un dossier réservé à l'app.</li>
 <li><strong>Exporter le fichier de sauvegarde</strong> : une copie chiffrée où tu veux (PC, clé USB, e-mail à toi-même).</li>
 </ul>
-<h3>Restaurer une sauvegarde</h3>
+</details>
+<details class="sheet" name="fr-ch14"><summary>Restaurer une sauvegarde</summary>
 <ol>
 <li><strong>Plus › Sauvegarde › Restaurer une sauvegarde</strong> ; sur un nouvel appareil, choisis la restauration au premier lancement.</li>
 <li>Choisis la sauvegarde (Google Drive ou fichier).</li>
 <li>Tape le mot de passe de l'époque, ou ta <strong>clé de secours</strong>.</li>
 <li>Vérifie l'aperçu (nombre d'opérations, de comptes…) et confirme. Une copie de l'état actuel est gardée avant.</li>
 </ol>
-<h3>Protéger l'accès</h3>
+</details>
+<details class="sheet" name="fr-ch14"><summary>Protéger l'accès</summary>
 <p>Dans <strong>Plus › Paramètres</strong> :</p>
 <ul>
 <li><strong>Verrouillage automatique</strong> après un délai ;</li>
@@ -297,19 +348,22 @@
 <li><strong>Nouvelle clé de secours</strong> : à noter et garder hors de l'appareil.</li>
 </ul>
 <p>Sur l'accueil, l'œil active le <strong>Mode discret</strong> : les montants sont masqués.</p>
-<h3>Clôturer une période et nettoyer l'historique</h3>
+</details>
+<details class="sheet" name="fr-ch14"><summary>Clôturer une période et nettoyer l'historique</summary>
 <ul>
 <li><strong>Clôture des périodes</strong> : une période clôturée ne peut plus être modifiée (ni ajout, ni import). Tu peux la rouvrir.</li>
 <li><strong>Purger l'historique des modifications</strong> : efface le journal des anciens changements. Ton mot de passe est demandé.</li>
 </ul>
-<h3>Supprimer le profil</h3>
+</details>
+<details class="sheet" name="fr-ch14"><summary>Supprimer le profil</summary>
 <ol>
 <li><strong>Plus › Paramètres › Supprimer le profil</strong>.</li>
 <li>Tape ton mot de passe, puis le mot <strong>SUPPRIMER</strong>. Coche <strong>Garder mes sauvegardes Google Drive</strong> si tu veux les conserver.</li>
 <li>L'app crée une <strong>dernière sauvegarde chiffrée</strong> et te demande où l'enregistrer. Tu pourras la rouvrir avec ton mot de passe ou ta clé de secours.</li>
 <li>Tout est ensuite effacé de l'appareil. S'il était synchronisé, il quitte aussi la synchronisation.</li>
 </ol>
-<h3>Synchroniser plusieurs appareils</h3>
+</details>
+<details class="sheet" name="fr-ch14"><summary>Synchroniser plusieurs appareils</summary>
 <p>Pour retrouver les mêmes données sur ton téléphone et ton ordinateur. Elles passent par le dossier réservé à l'app dans <strong>ton</strong> Google Drive, chiffrées avant l'envoi. Ce n'est pas instantané : compte environ une minute, avec Internet sur les deux appareils.</p>
 <ol>
 <li>Sur le premier appareil : <strong>Plus › Appareils et synchronisation</strong>, donne-lui un nom, puis <strong>Activer sur cet appareil</strong> et connecte ton compte Google.</li>
@@ -324,7 +378,9 @@
 <li><strong>Retirer un appareil</strong> (perdu, vendu) : depuis un autre appareil, <strong>Retirer</strong> dans la liste. Il ne reçoit plus rien de nouveau. Ce qu'il a déjà reçu reste dessus : protège-le par ton mot de passe, ou supprime le profil dessus si tu l'as encore.</li>
 <li>Si un appareil a une version plus récente de l'app, mets les autres à jour : l'app te le dit.</li>
 </ul>
-<h2>16. Questions fréquentes</h2>
+</details>
+</details>
+<details class="chapter" name="fr-ch"><summary>16. Questions fréquentes</summary>
 <ul>
 <li><strong>Pourquoi un montant est-il « provisoire » ?</strong> Le taux du jour n'était pas encore connu. Il est corrigé à la prochaine mise à jour des taux.</li>
 <li><strong>Pourquoi mon patrimoine n'a pas baissé quand j'ai prêté de l'argent ?</strong> Parce que l'argent t'est dû : il compte toujours dans ton patrimoine. Le solde du compte et ton disponible, eux, ont baissé.</li>
@@ -333,11 +389,12 @@
 <li><strong>Mon fichier ne contient aucune opération.</strong> Un export ne contient que la période choisie au moment de l'export : refais-le avec toute la période voulue.</li>
 <li><strong>Les textes sont trop grands.</strong> L'app suit la taille de police de ton téléphone et la limite au-delà d'une certaine taille.</li>
 </ul>
+</details>
   <section id="en">
 <h1 id="en-guide">User guide</h1>
 <p>FinIntel is a dashboard for your personal finances. Everything stays encrypted on your device: there is no server. The examples in this guide use made-up amounts.</p>
 <p>The first part explains the ideas. The second, <strong>How to</strong>, gives a step-by-step sheet for each feature.</p>
-<h2>1. The basics</h2>
+<details class="chapter" name="en-guide-ch"><summary>1. The basics</summary>
 <ul>
 <li><strong>Main currency</strong>: the currency the app uses for totals, analyses and forecasts (for example EUR). Each account keeps its own currency.</li>
 <li><strong>Account</strong>: a place where your money is (cash, bank, card, mobile money…). Its balance is always computed from its transactions: you never type it directly.</li>
@@ -346,14 +403,16 @@
 <li><strong>Net worth</strong>: your accounts, plus what you are owed, minus what you owe and third-party money you hold. Lending money does not lower it: the money only changed form.</li>
 <li><strong>Available</strong>: what you can still spend until the end of the period without touching what is planned.</li>
 </ul>
-<h2>2. Home</h2>
+</details>
+<details class="chapter" name="en-guide-ch"><summary>2. Home</summary>
 <ul>
 <li><strong>Available</strong>: included account balances + expected income − planned expenses − what is left in your budgets − your goals − your safety margin. Tap the <strong>i</strong> to see each term.</li>
 <li><strong>Spendable per day</strong>: available divided by the days left, today included.</li>
 <li><strong>Period summary</strong>: real income, real expenses and the difference.</li>
 <li><strong>Accounts</strong>: for each account, the <strong>end of period</strong> (balance + planned transactions) and, once the app has enough history, the end of period <strong>estimated with your usual spending</strong>.</li>
 </ul>
-<h2>3. Analysis and "Why?"</h2>
+</details>
+<details class="chapter" name="en-guide-ch"><summary>3. Analysis and "Why?"</summary>
 <ul>
 <li><strong>Verdict</strong>: one word for the period (good, normal, hard), with the details of the calculation.</li>
 <li><strong>Trend</strong>: income and expenses period by period, and your net worth curve. Tap a bar or a short amount ("4.8 M") to see the exact amount.</li>
@@ -361,7 +420,8 @@
 <li><strong>Breakdown</strong>: where your money goes, category by category.</li>
 <li><strong>Why?</strong>: explains what changed compared with the previous period (or your usual), on the same days.</li>
 </ul>
-<h2>4. Currencies and exchange rates</h2>
+</details>
+<details class="chapter" name="en-guide-ch"><summary>4. Currencies and exchange rates</summary>
 <p>To convert an amount into your main currency, the app uses, in this order:</p>
 <ul>
 <li>your <strong>real rate</strong> of the day (from an exchange you entered);</li>
@@ -369,8 +429,9 @@
 <li>the <strong>published rate</strong> for that day (fetched online: only currency codes and dates are sent);</li>
 <li>otherwise the <strong>last known rate</strong>: the conversion is marked "provisional", then fixed automatically when the right rate arrives.</li>
 </ul>
-<h2>5. How to — getting started</h2>
-<h3>Create an account</h3>
+</details>
+<details class="chapter" name="en-guide-ch"><summary>5. How to — getting started</summary>
+<details class="sheet" name="en-guide-ch4"><summary>Create an account</summary>
 <ol>
 <li>Open <strong>More › Accounts</strong>, then tap <strong>Add account</strong>.</li>
 <li>Give a name, a type (cash, bank…) and a currency.</li>
@@ -378,21 +439,25 @@
 <li>Choose whether it counts in <strong>available</strong> and in <strong>net worth</strong>. Savings you never touch can be left out of available.</li>
 </ol>
 <p><strong>Example</strong>: "Bank", EUR, opening balance 1,250.00 on March 1st.</p>
-<h3>Create a category or subcategory</h3>
+</details>
+<details class="sheet" name="en-guide-ch4"><summary>Create a category or subcategory</summary>
 <ol>
 <li>Open <strong>More › Categories</strong>.</li>
 <li>Tap <strong>Add category</strong>. For a subcategory, pick the parent category.</li>
 <li>Choose a name and an icon. A main category automatically gets a free color. The dropper at the end of the palette gives a <strong>custom color</strong>: the app warns you if it looks too much like a color already in use.</li>
 </ol>
 <p>To delete a category already in use, the app asks for a replacement category.</p>
-<h3>Choose when the period starts</h3>
+</details>
+<details class="sheet" name="en-guide-ch4"><summary>Choose when the period starts</summary>
 <ol>
 <li>Open <strong>More › Settings</strong>.</li>
 <li>Tap <strong>Period start day</strong> and choose a day from 1 to 28, or <strong>Last day of the month</strong>.</li>
 </ol>
 <p><strong>Example</strong>: your salary arrives on the 25th; with the 25th, your period runs from the 25th to the 24th of the next month.</p>
-<h2>6. How to — entering transactions</h2>
-<h3>Enter an expense or income</h3>
+</details>
+</details>
+<details class="chapter" name="en-guide-ch"><summary>6. How to — entering transactions</summary>
+<details class="sheet" name="en-guide-ch5"><summary>Enter an expense or income</summary>
 <ol>
 <li>Tap the <strong>+</strong> button.</li>
 <li>Choose <strong>Expense</strong> or <strong>Income</strong> and type the amount.</li>
@@ -401,14 +466,16 @@
 <li>Tap <strong>Save</strong>.</li>
 </ol>
 <p><strong>Example</strong>: you type "Bak", the app offers "Bakery, bread and croissants" with the Food category.</p>
-<h3>Record a transfer between your accounts</h3>
+</details>
+<details class="sheet" name="en-guide-ch5"><summary>Record a transfer between your accounts</summary>
 <ol>
 <li>Tap <strong>+</strong>, then <strong>Transfer</strong>.</li>
 <li>Choose the source account, the destination account (same currency) and the amount.</li>
 <li>Add a <strong>fee</strong> if the transfer cost something: it counts as a linked expense.</li>
 </ol>
 <p>A transfer is neither an expense nor income. If it goes to an account left out of available or net worth, it is marked "out of scope".</p>
-<h3>Record a currency exchange</h3>
+</details>
+<details class="sheet" name="en-guide-ch5"><summary>Record a currency exchange</summary>
 <ol>
 <li>Tap <strong>+</strong>, then <strong>Exchange</strong>.</li>
 <li>Choose the account that sends and the account that receives (different currencies).</li>
@@ -416,59 +483,69 @@
 <li>The app derives your real rate and uses it first for that day.</li>
 </ol>
 <p><strong>Example</strong>: 100.00 EUR sent, 107.50 USD received.</p>
-<h3>Split a transaction across categories</h3>
+</details>
+<details class="sheet" name="en-guide-ch5"><summary>Split a transaction across categories</summary>
 <ol>
 <li>In the entry screen, open <strong>Advanced options</strong>, then <strong>Split across categories</strong>.</li>
 <li>Choose a category and an amount per line, or switch to splitting <strong>in %</strong>.</li>
 <li>What is left to split must reach zero before saving.</li>
 </ol>
 <p><strong>Example</strong>: an 80.00 supermarket receipt: 60% Food, 40% Home.</p>
-<h3>Enter an amount not yet known (provisional)</h3>
+</details>
+<details class="sheet" name="en-guide-ch5"><summary>Enter an amount not yet known (provisional)</summary>
 <ol>
 <li>In the entry screen, open <strong>Advanced options</strong> and tick <strong>Provisional</strong>.</li>
 <li>Type an estimate.</li>
 <li>When the real amount is known (card statement), open the transaction and confirm the exact amount. After 3 days, an alert reminds you of amounts still provisional.</li>
 </ol>
 <p>Handy for a card payment in another currency.</p>
-<h3>Spread an expense over several months</h3>
+</details>
+<details class="sheet" name="en-guide-ch5"><summary>Spread an expense over several months</summary>
 <ol>
 <li>In <strong>Advanced options</strong>, choose <strong>Spread over</strong> and the number of months.</li>
 <li>The account balance moves on the real date, but analyses count an equal share each month.</li>
 </ol>
 <p><strong>Example</strong>: a 240.00 yearly insurance counted as 20.00 per month.</p>
-<h3>Record a purchase refund</h3>
+</details>
+<details class="sheet" name="en-guide-ch5"><summary>Record a purchase refund</summary>
 <ol>
 <li>Open the original purchase, then tap <strong>Purchase refund</strong>.</li>
 <li>Type the refunded amount.</li>
 <li>By default, the refund reduces the expense in the month of the purchase. Tick the option to count it on the date received instead.</li>
 </ol>
-<h3>Copy a transaction or use a template</h3>
+</details>
+<details class="sheet" name="en-guide-ch5"><summary>Copy a transaction or use a template</summary>
 <ul>
 <li><strong>Copy</strong>: open a transaction and tap <strong>Copy</strong>. The entry is prefilled, dated today.</li>
 <li><strong>Save a template</strong>: while entering, tap the bookmark icon at the top and give it a name ("Rent", "Phone top-up").</li>
 <li><strong>Use a template</strong>: your templates show at the top of the entry screen; tap one to prefill. Long-press to delete it.</li>
 </ul>
-<h3>Attachments, tags, private transactions</h3>
+</details>
+<details class="sheet" name="en-guide-ch5"><summary>Attachments, tags, private transactions</summary>
 <p>In <strong>Advanced options</strong>:</p>
 <ul>
 <li><strong>Attachments</strong>: a photo of the receipt, for example.</li>
 <li><strong>Tags</strong>: group transactions from different categories ("Holidays", "Wedding"). Add a tag, then filter by tag in Transactions.</li>
 <li><strong>Private</strong>: the transaction is hidden in PDF reports.</li>
 </ul>
-<h3>Fix or delete a transaction</h3>
+</details>
+<details class="sheet" name="en-guide-ch5"><summary>Fix or delete a transaction</summary>
 <ol>
 <li>Tap the transaction in <strong>Transactions</strong>.</li>
 <li>Edit it, or delete it: it goes to the <strong>Trash</strong> (More › Trash) for 30 days.</li>
 <li><strong>History</strong> shows every change; you can undo one of them.</li>
 </ol>
-<h3>Search, filter and sort</h3>
+</details>
+<details class="sheet" name="en-guide-ch5"><summary>Search, filter and sort</summary>
 <ul>
 <li>In <strong>Transactions</strong>, search looks in comments.</li>
 <li>The filter button limits by period, account, category, person, tag or flow type.</li>
 <li>The sort button orders by date or by amount.</li>
 </ul>
-<h2>7. How to — keeping balances right</h2>
-<h3>Reconcile an account</h3>
+</details>
+</details>
+<details class="chapter" name="en-guide-ch"><summary>7. How to — keeping balances right</summary>
+<details class="sheet" name="en-guide-ch6"><summary>Reconcile an account</summary>
 <ol>
 <li>Open <strong>More › Accounts</strong>, then the account.</li>
 <li>Tap the balance update button.</li>
@@ -477,10 +554,13 @@
 </ol>
 <p><strong>Example</strong>: the app says 280.00, your wallet holds 235.00: 45.00 goes to Unidentified.</p>
 <p>You can set a reconciliation reminder (weekly or monthly) in the account settings: when it is due, a notification and an alert remind you. The account page shows the next date.</p>
-<h3>Handle a duplicate</h3>
+</details>
+<details class="sheet" name="en-guide-ch6"><summary>Handle a duplicate</summary>
 <p>If a transaction looks like another one (same account, same amount, at most 2 days apart, similar comment), a <strong>duplicate alert</strong> shows up. Open it, then delete one of the two, or say it is not a duplicate: the pair will not be flagged again.</p>
-<h2>8. How to — budgets</h2>
-<h3>Create a budget</h3>
+</details>
+</details>
+<details class="chapter" name="en-guide-ch"><summary>8. How to — budgets</summary>
+<details class="sheet" name="en-guide-ch7"><summary>Create a budget</summary>
 <ol>
 <li>Open the <strong>Budgets</strong> tab, then <strong>New budget</strong>.</li>
 <li>Choose one or more categories and an amount per period.</li>
@@ -488,55 +568,67 @@
 <li>Optional: <strong>Roll over</strong>: what is left (or overspent) moves to the next period.</li>
 </ol>
 <p><strong>Example</strong>: Food, 300.00 per month.</p>
-<h3>Read and edit a budget</h3>
+</details>
+<details class="sheet" name="en-guide-ch7"><summary>Read and edit a budget</summary>
 <ul>
 <li>The bar turns orange at the warning threshold (80% by default, set in Settings) and red above 100%.</li>
 <li><strong>Projected</strong>: what you will have spent at the end of the period at the current pace.</li>
 <li><strong>Edit budget</strong>: choose whether the change applies from the start of the current period or from now. Past periods keep their old amount.</li>
 </ul>
-<h2>9. How to — due items and recurring items</h2>
-<h3>Create a recurring item</h3>
+</details>
+</details>
+<details class="chapter" name="en-guide-ch"><summary>9. How to — due items and recurring items</summary>
+<details class="sheet" name="en-guide-ch8"><summary>Create a recurring item</summary>
 <ol>
 <li>Open <strong>More › Recurring items</strong>, then <strong>New due item</strong>.</li>
 <li>Choose the type (expense, income, transfer), account, category, amount and frequency (for example monthly on the 5th).</li>
 <li>For a variable bill, tick <strong>Estimated amount</strong>: you will adjust it when confirming.</li>
 <li>For a single due item (a yearly tax), choose <strong>Once</strong>.</li>
 </ol>
-<h3>Confirm, skip or pause</h3>
+</details>
+<details class="sheet" name="en-guide-ch8"><summary>Confirm, skip or pause</summary>
 <ul>
 <li>In <strong>More › Due items</strong>, tap one: <strong>Confirm</strong> creates the transaction (amount and date adjustable), skipping ignores it this time.</li>
 <li><strong>Pause</strong> stops a recurring item without deleting it.</li>
 <li>A past due item not confirmed is <strong>late</strong>: it stays expected, without being counted as certain.</li>
 </ul>
 <p>The app can also suggest recurring items it found in your history: you accept or decline.</p>
-<h2>10. How to — debts, loans and third-party money</h2>
-<h3>Record a loan or a debt</h3>
+</details>
+</details>
+<details class="chapter" name="en-guide-ch"><summary>10. How to — debts, loans and third-party money</summary>
+<details class="sheet" name="en-guide-ch9"><summary>Record a loan or a debt</summary>
 <ol>
 <li>Open <strong>More › Debts and loans</strong>, then <strong>New loan or debt</strong>.</li>
 <li>Choose the person, the direction (lend or borrow), the amount, the account and, if you want, a due date.</li>
 <li>For a repayment: open the debt, then record the repayment received or made.</li>
 </ol>
 <p>Neither the loan nor its repayment is an expense or income. Your net worth does not move: what you are owed is counted in it.</p>
-<h3>Write off a loan</h3>
+</details>
+<details class="sheet" name="en-guide-ch9"><summary>Write off a loan</summary>
 <p>If the person does not repay, open the debt and tap <strong>Write off</strong>. What is left becomes a real expense, and your net worth drops by that amount.</p>
-<h3>Handle money collected for someone</h3>
+</details>
+<details class="sheet" name="en-guide-ch9"><summary>Handle money collected for someone</summary>
 <ol>
 <li>In <strong>More › Debts and loans</strong>, open the person.</li>
 <li>Record money you receive for them, then money you pay back.</li>
 <li>What is left to hand over shows in the <strong>Third-party money</strong> section.</li>
 </ol>
 <p><strong>Example</strong>: you collect 30.00 for a friend, then pay 10.00 back: 20.00 is left to hand over, shown separately and taken out of your net worth.</p>
-<h2>11. How to — goals, forecasts, simulations</h2>
-<h3>Create a goal</h3>
+</details>
+</details>
+<details class="chapter" name="en-guide-ch"><summary>11. How to — goals, forecasts, simulations</summary>
+<details class="sheet" name="en-guide-ch10"><summary>Create a goal</summary>
 <ol>
 <li>Open <strong>More › Goals</strong>, then <strong>New goal</strong>.</li>
 <li>Give a name, a target amount and a date.</li>
 <li>Choose the tracking: <strong>Linked accounts</strong> (the balance of a savings account) or <strong>Deposits</strong> (you note what you set aside).</li>
 <li>The app shows the effort per period. Money set aside is removed from available.</li>
 </ol>
-<h3>Read the forecast</h3>
+</details>
+<details class="sheet" name="en-guide-ch10"><summary>Read the forecast</summary>
 <p><strong>More › Forecast</strong> estimates the next periods (income, expenses, savings, net worth) from your recurring items and usual spending. It needs a few months of history.</p>
-<h3>Run a "What if?" simulation</h3>
+</details>
+<details class="sheet" name="en-guide-ch10"><summary>Run a "What if?" simulation</summary>
 <ol>
 <li>Open <strong>More › What if?</strong>.</li>
 <li>Choose: a <strong>Purchase</strong> on a date, a <strong>Category</strong> going down or up by a percentage, or a <strong>Saving</strong>.</li>
@@ -544,8 +636,10 @@
 <li>If you like the result, <strong>Create this budget</strong> or <strong>Create this goal</strong> turns it into a real budget or goal.</li>
 </ol>
 <p><strong>Example</strong>: "What if I spent 20% less on going out?"</p>
-<h2>12. How to — alerts, reminders, home</h2>
-<h3>Choose your alerts</h3>
+</details>
+</details>
+<details class="chapter" name="en-guide-ch"><summary>12. How to — alerts, reminders, home</summary>
+<details class="sheet" name="en-guide-ch11"><summary>Choose your alerts</summary>
 <p>In <strong>More › Settings</strong>:</p>
 <ul>
 <li>turn each alert type on or off: budget thresholds, late due items, negative projected balance, old provisional rates, exceptional expenses, probable duplicates, provisional amounts to confirm, reconciliations due, overdue off-device backup;</li>
@@ -553,31 +647,40 @@
 <li><strong>Notify new alerts</strong> sends a phone notification.</li>
 </ul>
 <p>Each alert shows only once. Find them all in <strong>More › Alerts</strong>.</p>
-<h3>Get reminders</h3>
+</details>
+<details class="sheet" name="en-guide-ch11"><summary>Get reminders</summary>
 <ol>
 <li>In <strong>More › Settings</strong>, tap <strong>Allow notifications</strong>.</li>
 <li>Set <strong>Reminders</strong> (how long before a due item).</li>
 <li>Turn on <strong>Quiet hours</strong> to receive nothing at night.</li>
 </ol>
 <p>Reminders cover due items, debts, your goals' target dates and reconciliations. They work without a network.</p>
-<h3>Customize home</h3>
+</details>
+<details class="sheet" name="en-guide-ch11"><summary>Customize home</summary>
 <p>At the bottom of Home, tap <strong>Customize home</strong>: tick the blocks to show and drag them to reorder.</p>
-<h2>13. How to — exchange rates</h2>
-<h3>Refresh rates</h3>
+</details>
+</details>
+<details class="chapter" name="en-guide-ch"><summary>13. How to — exchange rates</summary>
+<details class="sheet" name="en-guide-ch12"><summary>Refresh rates</summary>
 <p>Open <strong>More › Exchange rates</strong>, then <strong>Refresh rates</strong>. The app fetches today's rate and fixes provisional conversions with the rate of their date.</p>
-<h3>Type a rate by hand</h3>
+</details>
+<details class="sheet" name="en-guide-ch12"><summary>Type a rate by hand</summary>
 <p>In <strong>More › Exchange rates</strong>, tap <strong>Manual rate</strong>: choose the two currencies, the date and the rate. It takes priority over the published rate.</p>
-<h3>Choose the rates for net worth</h3>
+</details>
+<details class="sheet" name="en-guide-ch12"><summary>Choose the rates for net worth</summary>
 <p>In <strong>More › Settings</strong>, <strong>Rates for net worth</strong>: your real rates under 30 days old (default) or under 7 days, otherwise the published rate; or always the published rate. This only changes how your foreign-currency accounts are converted in net worth.</p>
-<h3>Change the main currency</h3>
+</details>
+<details class="sheet" name="en-guide-ch12"><summary>Change the main currency</summary>
 <ol>
 <li>Open <strong>More › Settings › Main currency</strong> and choose the new currency.</li>
 <li>The app shows a preview: net worth before and after.</li>
 <li>Confirm, then type your password.</li>
 </ol>
 <p>All your transactions are recomputed at the rate of their day. Your accounts keep their currency and balances.</p>
-<h2>14. How to — import and export</h2>
-<h3>Import a history</h3>
+</details>
+</details>
+<details class="chapter" name="en-guide-ch"><summary>14. How to — import and export</summary>
+<details class="sheet" name="en-guide-ch13"><summary>Import a history</summary>
 <ol>
 <li>Open <strong>More › Import</strong> and choose the file (Excel or CSV).</li>
 <li>The app recognizes exports from the reference app (with, optionally, the PDF for opening balances), FinIntel exports, or asks which column holds what.</li>
@@ -592,27 +695,32 @@
 <li>Missing rates are fetched online before the preview.</li>
 <li>An import can be cancelled later, from <strong>More › Import</strong>.</li>
 </ul>
-<h3>Export</h3>
+</details>
+<details class="sheet" name="en-guide-ch13"><summary>Export</summary>
 <p><strong>More › Export</strong>: choose the period and the format.</p>
 <ul>
 <li><strong>CSV</strong> or <strong>XLSX</strong>: your data, for a spreadsheet.</li>
 <li><strong>PDF</strong>: a report of the period (summary, chart, "Why?", transactions, private ones left out).</li>
 </ul>
-<h2>15. How to — backup and security</h2>
-<h3>Back up</h3>
+</details>
+</details>
+<details class="chapter" name="en-guide-ch"><summary>15. How to — backup and security</summary>
+<details class="sheet" name="en-guide-ch14"><summary>Back up</summary>
 <ul>
 <li>The app makes an encrypted backup on the device every day.</li>
 <li><strong>More › Backup</strong>, <strong>Google Drive backup</strong> section: once on, one encrypted backup a day goes to <strong>your</strong> Google Drive, in a folder reserved for the app.</li>
 <li><strong>Export backup file</strong>: an encrypted copy wherever you want (PC, USB stick, email to yourself).</li>
 </ul>
-<h3>Restore a backup</h3>
+</details>
+<details class="sheet" name="en-guide-ch14"><summary>Restore a backup</summary>
 <ol>
 <li><strong>More › Backup › Restore a backup</strong>; on a new device, choose restore at first launch.</li>
 <li>Choose the backup (Google Drive or file).</li>
 <li>Type the password from that time, or your <strong>recovery key</strong>.</li>
 <li>Check the preview (number of transactions, accounts…) and confirm. A copy of the current state is kept first.</li>
 </ol>
-<h3>Protect access</h3>
+</details>
+<details class="sheet" name="en-guide-ch14"><summary>Protect access</summary>
 <p>In <strong>More › Settings</strong>:</p>
 <ul>
 <li><strong>Auto-lock</strong> after a delay;</li>
@@ -622,19 +730,22 @@
 <li><strong>New recovery key</strong>: write it down and keep it off the device.</li>
 </ul>
 <p>On Home, the eye turns on <strong>Discreet mode</strong>: amounts are hidden.</p>
-<h3>Close a period and clean the history</h3>
+</details>
+<details class="sheet" name="en-guide-ch14"><summary>Close a period and clean the history</summary>
 <ul>
 <li><strong>Period closing</strong>: a closed period can no longer be changed (no new entries, no import). You can reopen it.</li>
 <li><strong>Purge change history</strong>: deletes the log of old changes. Your password is asked.</li>
 </ul>
-<h3>Delete the profile</h3>
+</details>
+<details class="sheet" name="en-guide-ch14"><summary>Delete the profile</summary>
 <ol>
 <li><strong>More › Settings › Delete profile</strong>.</li>
 <li>Type your password, then the word <strong>DELETE</strong>. Tick <strong>Keep my Google Drive backups</strong> to keep them.</li>
 <li>The app creates a <strong>last encrypted backup</strong> and asks where to save it. You can open it again with your password or recovery key.</li>
 <li>Everything is then erased from the device. If it was synced, it also leaves sync.</li>
 </ol>
-<h3>Sync several devices</h3>
+</details>
+<details class="sheet" name="en-guide-ch14"><summary>Sync several devices</summary>
 <p>To keep the same data on your phone and your computer. It goes through the app's private folder in <strong>your</strong> Google Drive, encrypted before it leaves the device. It is not instant: allow about a minute, with Internet on both devices.</p>
 <ol>
 <li>On the first device: <strong>More › Devices and sync</strong>, give it a name, then <strong>Turn on for this device</strong> and connect your Google account.</li>
@@ -649,7 +760,9 @@
 <li><strong>Remove a device</strong> (lost, sold): from another device, <strong>Remove</strong> in the list. It receives nothing new. What it already received stays on it: it is protected by your password, or delete the profile on it if you still have it.</li>
 <li>If a device runs a newer version of the app, update the others: the app tells you.</li>
 </ul>
-<h2>16. Questions</h2>
+</details>
+</details>
+<details class="chapter" name="en-guide-ch"><summary>16. Questions</summary>
 <ul>
 <li><strong>Why is an amount "provisional"?</strong> The day's rate was not known yet. It is fixed at the next rate refresh.</li>
 <li><strong>Why did my net worth not drop when I lent money?</strong> Because the money is owed to you: it still counts in your net worth. The account balance and your available did drop.</li>
@@ -658,6 +771,7 @@
 <li><strong>My file has no transactions.</strong> An export only holds the period chosen when exporting: export again with the whole period you want.</li>
 <li><strong>Text is too large.</strong> The app follows your phone's font size and caps it above a certain size.</li>
 </ul>
+</details>
   </section>
 </main>
 </body>
